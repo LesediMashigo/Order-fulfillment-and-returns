@@ -2,7 +2,7 @@
 
 **A Python, SQL, and dashboard portfolio project by Lesedi Mashigo**
 
-[Local dashboard](dashboard/index.html) · [Data dictionary](docs/data_dictionary.md) · [Power BI guide](powerbi/dashboard_guide.md)
+[Live dashboard](https://lesedimashigo.github.io/Order-fulfillment-and-returns/retail-fulfillment-returns/dashboard/index.html) · [Data dictionary](docs/data_dictionary.md) · [Power BI guide](powerbi/dashboard_guide.md)
 
 > **Project status:** complete and reproducible  
 > **Data:** synthetic; intentionally includes data-quality issues and designed patterns  
