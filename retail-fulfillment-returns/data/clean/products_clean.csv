@@ -1,0 +1,101 @@
+product_id,product_name,category,subcategory,unit_cost,list_price,supplier_id,launch_date,stock_quantity,reorder_point
+20001,Pulse Headphones Max,Electronics,Headphones,79.3,154.99,508,2026-01-12,1,32
+20002,Quill Smartwatch Plus,Electronics,Smartwatches,156.41,253.99,508,2022-05-09,,35
+20003,Vale Charger Pro,Electronics,Phone Accessories,29.8,51.99,507,2024-04-02,28,34
+20004,Terra Speaker Max,Electronics,Speakers,33.52,83.99,503,2024-04-07,180,29
+20005,Kite Headphones Pro,Electronics,Headphones,42.95,63.99,512,2024-06-12,74,30
+20006,Luma Smartwatch Plus,Electronics,Smartwatches,57.0,144.99,514,2022-06-04,279,35
+20007,Kite Charger Max,Electronics,Phone Accessories,26.75,55.99,507,2023-01-06,33,24
+20008,Luma Speaker Lite,Electronics,Speakers,17.24,32.99,515,2022-08-15,275,28
+20009,Pulse Headphones,Electronics,Headphones,103.26,174.99,507,2022-11-09,44,22
+20010,Harbor Smartwatch Lite,Electronics,Smartwatches,58.31,124.99,507,2023-11-14,82,29
+20011,Luma Charger Classic,Electronics,Phone Accessories,4.92,7.99,505,2023-10-27,0,47
+20012,Kite Speaker,Electronics,Speakers,37.44,67.99,511,2025-08-26,250,40
+20013,Apex Headphones Classic,Electronics,Headphones,44.51,80.99,510,2023-07-29,92,22
+20014,Drift Smartwatch,Electronics,Smartwatches,81.51,172.99,507,2022-12-14,389,35
+20015,Nova Charger Lite,Electronics,Phone Accessories,11.44,17.99,501,2024-04-01,210,23
+20016,Apex Speaker Plus,Electronics,Speakers,27.19,46.99,512,2023-05-21,81,113
+20017,Orbit Headphones Lite,Electronics,Headphones,44.31,70.99,512,2025-01-13,0,77
+20018,Kite Smartwatch Max,Electronics,Smartwatches,61.68,143.99,508,2023-05-17,185,30
+20019,Ember Charger Lite,Electronics,Phone Accessories,9.88,19.99,510,2022-10-29,100,35
+20020,Vale Speaker Pro,Electronics,Speakers,12.46,29.99,508,2024-08-19,48,47
+20021,Ember Headphones Lite,Electronics,Headphones,35.54,52.99,512,2024-02-18,105,56
+20022,Pulse Smartwatch Pro,Electronics,Smartwatches,41.3,100.99,511,2024-06-21,11,28
+20023,Luma Charger Plus,Electronics,Phone Accessories,8.3,14.99,501,2022-06-26,131,32
+20024,Kite Speaker Lite,Electronics,Speakers,61.15,119.99,507,2023-09-20,150,23
+20025,Ember Headphones Classic,Electronics,Headphones,18.17,35.99,503,2022-02-11,32,52
+20026,Orbit Smartwatch Lite,Electronics,Smartwatches,32.47,78.99,507,2023-08-11,227,26
+20027,Zenith Charger Plus,Electronics,Phone Accessories,12.58,25.99,515,2025-03-23,194,42
+20028,Nova Speaker,Electronics,Speakers,43.65,70.99,508,2022-10-03,122,20
+20029,Cedar Men's Shirt Pro,Apparel,Men's Clothing,44.67,80.99,505,2024-03-18,41,35
+20030,Terra Women's Dress,Apparel,Women's Clothing,24.56,47.99,513,2022-12-30,157,94
+20031,Orbit Sneaker,Apparel,Footwear,23.48,42.99,511,2023-10-28,71,20
+20032,Quill Jacket Classic,Apparel,Outerwear,84.33,140.99,502,2022-11-17,113,28
+20033,Apex Men's Shirt Plus,Apparel,Men's Clothing,8.99,22.99,506,2023-07-01,168,112
+20034,Luma Women's Dress Max,Apparel,Women's Clothing,39.43,82.99,505,2023-09-27,23,54
+20035,Luma Sneaker,Apparel,Footwear,34.36,51.99,501,2023-06-18,16,40
+20036,Apex Jacket Classic,Apparel,Outerwear,153.45,236.99,514,2024-04-25,65,70
+20037,Nova Men's Shirt Classic,Apparel,Men's Clothing,18.04,37.99,510,2022-12-02,345,29
+20038,Vale Women's Dress Lite,Apparel,Women's Clothing,13.28,21.99,515,2022-01-06,399,68
+20039,Zenith Sneaker,Apparel,Footwear,26.43,41.99,503,2024-01-17,129,20
+20040,Terra Jacket Lite,Apparel,Outerwear,86.46,196.99,512,2024-09-25,0,35
+20041,Quill Men's Shirt,Apparel,Men's Clothing,15.65,36.99,504,2022-06-24,0,23
+20042,Orbit Women's Dress Plus,Apparel,Women's Clothing,27.07,64.99,511,2024-07-16,105,269
+20043,Nova Sneaker Classic,Apparel,Footwear,29.19,46.99,512,2022-03-26,82,35
+20044,Apex Jacket Pro,Apparel,Outerwear,40.15,60.99,505,2024-08-31,215,24
+20045,Cedar Men's Shirt Lite,Apparel,Men's Clothing,32.66,48.99,509,2026-05-15,281,22
+20046,Cedar Women's Dress Classic,Apparel,Women's Clothing,24.7,59.99,501,2022-05-21,103,26
+20047,Quill Sneaker Classic,Apparel,Footwear,57.41,86.99,510,2024-03-15,105,30
+20048,Kite Jacket Lite,Apparel,Outerwear,21.05,50.99,507,2024-04-09,86,44
+20049,Terra Men's Shirt Max,Apparel,Men's Clothing,21.9,38.99,505,2024-05-17,286,32
+20050,Vale Women's Dress,Apparel,Women's Clothing,18.78,36.99,505,2023-10-14,181,20
+20051,Pulse Sneaker Max,Apparel,Footwear,23.0,50.99,515,2024-01-17,40,20
+20052,Luma Jacket Lite,Apparel,Outerwear,31.26,55.99,514,2024-04-04,338,54
+20053,Luma Men's Shirt,Apparel,Men's Clothing,33.51,77.99,507,2022-10-12,6,22
+20054,Apex Women's Dress Lite,Apparel,Women's Clothing,7.53,18.99,509,2025-08-20,267,83
+20055,Harbor Pan Set Lite,Home & Kitchen,Cookware,44.32,88.99,508,2024-09-11,203,23
+20056,Pulse Blender Lite,Home & Kitchen,Small Appliances,64.46,163.99,504,2024-06-08,2750,23
+20057,Terra Table Lamp,Home & Kitchen,Home Decor,17.67,34.99,506,2022-01-08,0,32
+20058,Apex Pan Set,Home & Kitchen,Cookware,15.74,24.99,513,2026-05-15,89,22
+20059,Harbor Blender Lite,Home & Kitchen,Small Appliances,121.96,180.99,510,2024-03-13,42,36
+20060,Drift Table Lamp Classic,Home & Kitchen,Home Decor,23.12,54.99,515,2023-06-21,2400,35
+20061,Zenith Pan Set Classic,Home & Kitchen,Cookware,27.25,54.99,501,2023-10-02,99,24
+20062,Apex Blender Plus,Home & Kitchen,Small Appliances,39.39,77.99,508,2022-08-21,41,23
+20063,Vale Table Lamp Lite,Home & Kitchen,Home Decor,10.37,20.99,507,2023-11-17,307,30
+20064,Quill Pan Set Classic,Home & Kitchen,Cookware,78.64,149.99,515,2022-11-25,140,26
+20065,Harbor Blender Plus,Home & Kitchen,Small Appliances,68.34,109.99,,2023-06-17,146,28
+20066,Orbit Table Lamp Plus,Home & Kitchen,Home Decor,22.03,49.99,514,2023-11-26,355,22
+20067,Apex Pan Set Plus,Home & Kitchen,Cookware,31.45,76.99,515,2025-10-10,161,32
+20068,Luma Blender Classic,Home & Kitchen,Small Appliances,26.03,38.99,509,2023-02-11,58,53
+20069,Apex Table Lamp Lite,Home & Kitchen,Home Decor,37.83,56.99,508,2025-11-15,161,20
+20070,Drift Pan Set,Home & Kitchen,Cookware,15.93,28.99,511,2023-07-27,46,24
+20071,Cedar Blender Plus,Home & Kitchen,Small Appliances,84.9,136.99,503,2023-05-08,68,30
+20072,Quill Table Lamp Classic,Home & Kitchen,Home Decor,5.39,12.99,511,2022-03-29,126,20
+20073,Vale Face Serum Classic,Beauty,Skincare,24.99,42.99,513,2022-11-30,196,29
+20074,Kite Shampoo Plus,Beauty,Haircare,5.87,11.99,515,2022-11-11,61,28
+20075,Luma Eau de Parfum Classic,Beauty,Fragrance,60.34,117.99,503,2023-01-19,87,23
+20076,Cedar Face Serum Plus,Beauty,Skincare,37.45,60.99,510,2023-04-25,87,24
+20077,Quill Shampoo Pro,Beauty,Haircare,19.29,28.99,514,2022-04-29,,35
+20078,Drift Eau de Parfum,Beauty,Fragrance,20.03,35.99,507,2025-02-21,102,23
+20079,Quill Face Serum Pro,Beauty,Skincare,22.49,47.99,507,2022-11-12,335,26
+20080,Cedar Shampoo,Beauty,Haircare,26.41,42.99,515,2023-01-26,68,29
+20081,Nova Eau de Parfum,Beauty,Fragrance,28.39,44.99,515,2023-10-28,63,23
+20082,Ember Face Serum Max,Beauty,Skincare,13.43,32.99,501,2024-05-13,,28
+20083,Harbor Shampoo Lite,Beauty,Haircare,5.51,8.99,514,2022-01-15,152,20
+20084,Luma Yoga Kit,Sports & Outdoors,Fitness,4.96,12.99,510,2024-03-30,1990,40
+20085,Terra Tent,Sports & Outdoors,Camping,23.48,36.99,513,2023-11-01,31,28
+20086,Harbor Yoga Kit Max,Sports & Outdoors,Fitness,49.51,83.99,,2023-03-23,3100,22
+20087,Cedar Tent Classic,Sports & Outdoors,Camping,14.87,27.99,510,2023-07-03,,29
+20088,Nova Yoga Kit Lite,Sports & Outdoors,Fitness,10.8,17.99,505,2022-01-16,119,23
+20089,Cedar Tent,Sports & Outdoors,Camping,139.17,246.99,504,2025-11-29,1850,22
+20090,Zenith Yoga Kit Pro,Sports & Outdoors,Fitness,31.1,71.99,506,2022-04-02,117,29
+20091,Quill Tent Lite,Sports & Outdoors,Camping,39.98,64.99,507,2023-09-29,122,24
+20092,Luma Yoga Kit Pro,Sports & Outdoors,Fitness,61.62,130.99,504,2023-08-02,62,40
+20093,Ember Tent Pro,Sports & Outdoors,Camping,94.67,222.99,514,2023-05-24,0,29
+20094,Pulse Board Game Max,Toys & Games,Board Games,6.3,14.99,510,2022-10-06,310,26
+20095,Vale Block Set Max,Toys & Games,Building Sets,32.51,56.99,513,2023-02-16,171,23
+20096,Terra Board Game Max,Toys & Games,Board Games,14.72,30.99,,2022-02-06,137,22
+20097,Pulse Block Set Pro,Toys & Games,Building Sets,15.99,28.99,509,2023-07-20,95,23
+20098,Ember Board Game Lite,Toys & Games,Board Games,16.14,33.99,503,2024-02-27,125,28
+20099,Pulse Block Set Max,Toys & Games,Building Sets,28.31,57.99,507,2023-05-28,135,24
+20100,Zenith Board Game Classic,Toys & Games,Board Games,28.14,52.99,504,2023-06-05,42,29

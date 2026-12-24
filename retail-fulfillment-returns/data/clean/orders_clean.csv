@@ -1,0 +1,489 @@
+order_id,customer_id,product_id,order_date,quantity_ordered,unit_price,discount_applied,shipping_cost,order_status,payment_method,delivery_days,sales_channel,warehouse_region,shipping_method,promised_days,ship_date,delivery_date,is_returned,return_date,return_reason,customer_rating,is_late,flag_bulk,flag_extreme_delay,flag_discount_over_40,flag_shipping_outlier
+100001,10012,20034,2024-11-01,1,80.5,0.15,6.28,Delivered,Credit Card,4,Website,US-Central,Standard,7,2024-11-01,2024-11-05,0,,,,False,False,False,False,False
+100002,10175,20090,2024-11-02,2,71.99,0.0,12.52,Delivered,Debit Card,9,Website,ZA-Gauteng,Express,5,2024-11-05,2024-11-11,0,,,,True,False,False,False,False
+100003,10209,20025,2024-11-02,2,35.99,0.15,6.28,Delivered,Bank Transfer,5,Mobile App,ZA-Gauteng,Standard,9,2024-11-02,2024-11-07,0,,,,False,False,False,False,False
+100004,10240,20055,2024-11-04,1,88.99,0.0,7.95,Delivered,Credit Card,5,Mobile App,ZA-Gauteng,Standard,9,2024-11-06,2024-11-09,0,,,,False,False,False,False,False
+100005,10072,20048,2024-11-06,1,50.99,0.4,14.83,Returned,Buy Now Pay Later,9,Mobile App,APAC-Sydney,Express,5,2024-11-09,2024-11-15,1,2024-11-29,Not Recorded,2.0,True,False,False,False,False
+100006,10195,20036,2024-11-06,2,229.88,0.2,0.0,Cancelled,Credit Card,,Marketplace,APAC-Sydney,Standard,9,,,0,,,,,False,False,False,False
+100007,10251,20036,2024-11-08,1,229.88,0.05,0.0,Returned,Buy Now Pay Later,11,Website,US-East,Standard,7,2024-11-12,2024-11-19,1,2024-12-12,Not as Described,2.0,True,False,False,False,False
+100008,10214,20046,2024-11-09,1,61.79,0.15,6.7,Delivered,Buy Now Pay Later,7,Mobile App,US-West,Standard,7,2024-11-09,2024-11-16,0,,,4.0,False,False,False,False,False
+100009,10180,20079,2024-11-10,1,47.99,0.25,18.84,Delivered,Credit Card,2,Website,US-West,Express,3,2024-11-11,2024-11-12,0,,,,False,False,False,False,False
+100010,10127,20006,2024-11-12,1,144.99,0.25,16.77,Delivered,Credit Card,1,Marketplace,US-Central,Express,3,2024-11-12,2024-11-13,0,,,,False,False,False,False,False
+100011,10120,20066,2024-11-13,1,51.49,0.05,7.9,Returned,PayPal,8,Website,US-East,Standard,7,2024-11-14,2024-11-21,1,2024-12-03,Arrived Too Late,,True,False,False,False,False
+100012,10042,20037,2024-11-13,1,37.99,0.15,,Delivered,Credit Card,2,Website,US-Central,Express,3,2024-11-13,2024-11-15,0,,,5.0,False,False,False,False,False
+100013,10031,20013,2024-11-14,1,83.42,0.1,13.77,Delivered,Buy Now Pay Later,2,Website,US-West,Express,3,2024-11-14,2024-11-16,0,,,5.0,False,False,False,False,False
+100014,10280,20093,2024-11-16,1,222.99,0.3,0.0,Delivered,Debit Card,9,Website,US-Central,Economy,10,2024-11-18,2024-11-25,0,,,5.0,False,False,False,False,False
+100015,10206,20043,2024-11-16,1,46.99,0.0,12.17,Returned,Debit Card,8,Marketplace,US-West,Express,3,2024-11-17,2024-11-24,1,2024-12-15,Arrived Too Late,1.0,True,False,False,False,False
+100016,10152,20011,2024-11-16,1,7.99,0.0,7.82,Delivered,Credit Card,8,Mobile App,US-Central,Standard,7,2024-11-19,2024-11-24,0,,,3.0,True,False,False,False,False
+100017,10045,20033,2024-11-16,4,22.3,0.2,9.36,Delivered,Credit Card,14,Marketplace,US-East,Standard,7,2024-11-19,2024-11-30,0,,,4.0,True,False,False,False,False
+100018,10298,20038,2024-11-17,2,21.99,0.3,8.11,Delivered,PayPal,6,Marketplace,EU-West,Standard,7,2024-11-18,2024-11-23,0,,,,False,False,False,False,False
+100019,10276,20077,2024-11-17,2,28.99,0.0,7.11,Delivered,Credit Card,4,Mobile App,US-East,Standard,7,2024-11-18,2024-11-21,0,,,,False,False,False,False,False
+100020,10157,20057,2024-11-18,1,34.99,0.15,11.82,Delivered,Debit Card,3,Website,APAC-Sydney,Express,5,2024-11-20,2024-11-21,0,,,,False,False,False,False,False
+100021,10036,20041,2024-11-20,1,35.88,0.15,5.0,Delivered,Credit Card,18,Mobile App,ZA-Gauteng,Economy,12,2024-11-22,2024-12-08,0,,,4.0,True,False,False,False,False
+100022,10004,20023,2024-11-20,1,14.99,0.1,8.71,Returned,PayPal,13,Website,US-Central,Standard,7,2024-11-24,2024-12-03,1,2024-12-11,Arrived Too Late,1.0,True,False,False,False,False
+100023,10223,20073,2024-11-22,1,41.7,0.15,5.8,Delivered,PayPal,11,Website,US-Central,Standard,7,2024-11-24,2024-12-03,0,,,4.0,True,False,False,False,False
+100024,10049,20092,2024-11-23,1,130.99,0.15,6.3,Delivered,Debit Card,5,Website,US-West,Standard,7,2024-11-24,2024-11-28,0,,,4.0,False,False,False,False,False
+100025,10076,20035,2024-11-24,1,51.99,0.1,9.12,Delivered,Buy Now Pay Later,3,Website,US-East,Standard,7,2024-11-24,2024-11-27,0,,,4.0,False,False,False,False,False
+100026,10018,20064,2024-11-24,1,145.49,0.15,,Delivered,Credit Card,4,Marketplace,EU-West,Standard,7,2024-11-25,2024-11-28,0,,,5.0,False,False,False,False,False
+100027,10093,20068,2024-11-24,3,38.99,0.15,9.68,Returned,Bank Transfer,11,Mobile App,APAC-Sydney,Standard,9,2024-11-26,2024-12-05,1,2024-12-10,Arrived Too Late,2.0,True,False,False,False,False
+100028,10105,20044,2024-11-25,2,60.99,0.15,7.64,Delivered,Debit Card,14,Website,ZA-Gauteng,Standard,9,2024-11-27,2024-12-09,0,,,3.0,True,False,False,False,False
+100029,10201,20038,2024-11-25,4,21.99,0.05,20.41,Delivered,Credit Card,11,Mobile App,APAC-Sydney,Express,5,2024-11-27,2024-12-06,0,,,2.0,True,False,False,False,False
+100030,10022,20100,2024-11-26,1,52.99,0.15,7.39,Returned,PayPal,6,Mobile App,US-Central,Standard,7,2024-11-27,2024-12-02,1,2024-12-07,Damaged in Transit,,False,False,False,False,False
+100031,10251,20009,2024-11-26,1,174.99,0.25,16.08,Delivered,Debit Card,2,Marketplace,US-East,Express,3,2024-11-27,2024-11-28,0,,,5.0,False,False,False,False,False
+100032,10050,20048,2024-11-26,5,50.99,0.1,0.0,Delivered,Credit Card,6,Website,US-East,Standard,7,2024-11-26,2024-12-02,0,,,,False,False,False,False,False
+100033,10237,20040,2024-11-27,1,196.99,0.15,0.0,Returned,PayPal,11,Website,EU-West,Standard,7,2024-11-29,2024-12-08,1,2024-12-27,Wrong Size/Fit,3.0,True,False,False,False,False
+100034,10004,20004,2024-11-28,1,83.99,0.25,8.58,Cancelled,Credit Card,,Website,US-East,Standard,7,,,0,,,,,False,False,False,False
+100035,10190,20003,2024-11-29,1,50.43,0.2,17.32,Delivered,Credit Card,2,Mobile App,US-East,Express,3,2024-11-30,2024-12-01,0,,,4.0,False,False,False,False,False
+100036,10027,20015,2024-11-30,2,17.99,0.1,9.38,Delivered,Credit Card,3,Website,US-West,Standard,7,2024-12-01,2024-12-03,0,,,4.0,False,False,False,False,False
+100037,10245,20074,2024-11-30,1,12.35,0.0,9.42,Delivered,Credit Card,4,Mobile App,US-Central,Standard,7,2024-12-02,2024-12-04,0,,,5.0,False,False,False,False,False
+100038,10025,20049,2024-12-01,1,38.99,0.0,8.6,Delivered,PayPal,4,Website,US-West,Standard,7,2024-12-03,2024-12-05,0,,,4.0,False,False,False,False,False
+100039,10215,20052,2024-12-02,2,55.99,0.4,8.94,Returned,Credit Card,11,Mobile App,US-Central,Standard,7,2024-12-06,2024-12-13,1,2024-12-15,Not Recorded,2.0,True,False,False,False,False
+100040,10068,20052,2024-12-03,1,55.99,0.25,5.91,Delivered,Debit Card,10,Website,US-West,Standard,7,2024-12-04,2024-12-13,0,,,,True,False,False,False,False
+100041,10101,20094,2024-12-04,2,14.54,0.2,5.21,Delivered,Buy Now Pay Later,8,Mobile App,US-Central,Economy,10,2024-12-04,2024-12-12,0,,,4.0,False,False,False,False,False
+100042,10020,20011,2024-12-04,3,7.99,0.15,8.09,Delivered,Credit Card,4,Website,EU-West,Standard,7,2024-12-04,2024-12-08,0,,,4.0,False,False,False,False,False
+100043,10275,20042,2024-12-05,1,66.94,0.2,5.66,Returned,Credit Card,8,Website,US-West,Economy,10,2024-12-05,2024-12-13,1,2024-12-25,Changed Mind,4.0,False,False,False,False,False
+100044,10019,20063,2024-12-06,5,20.99,0.25,15.61,Delivered,Credit Card,2,Mobile App,US-West,Express,3,2024-12-07,2024-12-08,0,,,,False,False,False,False,False
+100045,10188,20048,2024-12-07,1,52.52,0.05,18.74,Delivered,Credit Card,8,Website,EU-West,Express,3,2024-12-09,2024-12-15,0,,,2.0,True,False,False,False,False
+100046,10226,20068,2024-12-08,1,38.99,0.15,6.93,Delivered,PayPal,14,Website,APAC-Sydney,Standard,9,2024-12-12,2024-12-22,0,,,2.0,True,False,False,False,False
+100047,10184,20030,2024-12-09,1,47.99,0.05,9.18,Delivered,Credit Card,4,Website,US-West,Standard,7,2024-12-11,2024-12-13,0,,,5.0,False,False,False,False,False
+100048,10059,20034,2024-12-09,1,80.5,0.25,8.99,Delivered,Buy Now Pay Later,4,Website,US-East,Standard,7,2024-12-11,2024-12-13,0,,,4.0,False,False,False,False,False
+100049,10204,20011,2024-12-10,1,7.99,0.05,4.58,Cancelled,Buy Now Pay Later,,Website,US-West,Economy,10,,,0,,,,,False,False,False,False
+100050,10100,20010,2024-12-11,3,124.99,0.1,0.0,Delivered,PayPal,3,Website,US-West,Standard,7,2024-12-13,2024-12-14,0,,,,False,False,False,False,False
+100051,10188,20079,2024-12-11,1,46.55,0.0,5.37,Cancelled,Bank Transfer,,Website,EU-West,Economy,10,,,0,,,,,False,False,False,False
+100052,10006,20052,2024-12-12,1,54.31,0.15,18.78,Delivered,Credit Card,2,Mobile App,US-East,Express,3,2024-12-12,2024-12-14,0,,,3.0,False,False,False,False,False
+100053,10131,20043,2024-12-12,1,46.99,0.15,14.48,Delivered,Credit Card,3,Website,US-West,Express,3,2024-12-14,2024-12-15,0,,,,False,False,False,False,False
+100054,10284,20048,2024-12-13,1,50.99,0.0,7.99,Delivered,Buy Now Pay Later,6,Mobile App,US-East,Standard,7,2024-12-14,2024-12-19,0,,,5.0,False,False,False,False,False
+100055,10015,20002,2024-12-14,1,253.99,0.1,0.0,Delivered,Debit Card,4,Website,US-West,Standard,7,2024-12-14,2024-12-18,0,,,4.0,False,False,False,False,False
+100056,10161,20093,2024-12-17,1,222.99,0.0,15.04,Delivered,Credit Card,2,Marketplace,EU-West,Express,3,2024-12-18,2024-12-19,0,,,,False,False,False,False,False
+100057,10004,20041,2024-12-17,1,36.99,0.3,13.36,Delivered,Credit Card,2,Mobile App,US-East,Express,3,2024-12-18,2024-12-19,0,,,4.0,False,False,False,False,False
+100058,10111,20090,2024-12-18,1,71.99,0.0,6.03,Delivered,Credit Card,5,Mobile App,US-East,Standard,7,2024-12-19,2024-12-23,0,,,5.0,False,False,False,False,False
+100059,10025,20068,2024-12-18,1,40.16,0.15,9.24,Delivered,Debit Card,10,Mobile App,US-West,Standard,7,2024-12-19,2024-12-28,0,,,3.0,True,False,False,False,False
+100060,10143,20084,2024-12-19,3,12.99,0.15,7.24,Delivered,PayPal,7,Mobile App,ZA-Gauteng,Standard,9,2024-12-19,2024-12-26,0,,,4.0,False,False,False,False,False
+100061,10182,20080,2024-12-20,1,42.99,0.0,5.92,Delivered,Credit Card,4,Mobile App,ZA-Gauteng,Standard,9,2024-12-21,2024-12-24,0,,,5.0,False,False,False,False,False
+100062,10082,20011,2024-12-20,1,7.75,0.4,8.52,Delivered,Credit Card,6,Mobile App,US-East,Standard,7,2024-12-22,2024-12-26,0,,,5.0,False,False,False,False,False
+100063,10237,20036,2024-12-21,1,236.99,0.0,0.0,Delivered,Credit Card,17,Website,EU-West,Economy,10,2024-12-22,2025-01-07,0,,,3.0,True,False,False,False,False
+100064,10080,20032,2024-12-25,3,140.99,0.15,0.0,Delivered,Debit Card,6,Mobile App,US-East,Standard,7,2024-12-25,2024-12-31,0,,,,False,False,False,False,False
+100065,10165,20100,2024-12-25,1,52.99,0.15,15.2,Delivered,Credit Card,4,Website,APAC-Sydney,Express,5,2024-12-25,2024-12-29,0,,,5.0,False,False,False,False,False
+100066,10272,20036,2024-12-27,1,236.99,0.15,17.51,Returned,Debit Card,2,Website,US-West,Express,3,2024-12-28,2024-12-29,1,2025-01-03,Wrong Size/Fit,3.0,False,False,False,False,False
+100067,10075,20096,2024-12-28,1,30.06,0.2,6.9,Delivered,Buy Now Pay Later,6,Website,US-East,Standard,7,2024-12-29,2025-01-03,0,,,,False,False,False,False,False
+100068,10209,20036,2024-12-28,1,229.88,0.05,0.0,Delivered,Credit Card,5,Website,ZA-Gauteng,Standard,9,2024-12-28,2025-01-02,0,,,5.0,False,False,False,False,False
+100069,10269,20034,2024-12-29,1,82.99,0.2,18.37,Delivered,Credit Card,2,Website,US-East,Express,3,2024-12-29,2024-12-31,0,,,5.0,False,False,False,False,False
+100070,10085,20040,2024-12-29,4,196.99,0.15,0.0,Delivered,Credit Card,5,Mobile App,US-West,Standard,7,2024-12-30,2025-01-03,0,,,4.0,False,False,False,False,False
+100071,10288,20036,2024-12-31,2,236.99,0.0,0.0,Cancelled,Debit Card,,Website,US-East,Standard,7,,,0,,,,,False,False,False,False
+100072,10208,20073,2024-12-31,2,42.99,0.15,6.58,Delivered,Debit Card,5,Mobile App,US-West,Standard,7,2024-12-31,2025-01-05,0,,,5.0,False,False,False,False,False
+100073,10177,20029,2024-12-31,1,78.56,0.25,9.5,Returned,Credit Card,6,Website,US-Central,Standard,7,2024-12-31,2025-01-06,1,2025-01-20,Wrong Size/Fit,3.0,False,False,False,False,False
+100074,10250,20038,2025-01-03,1,21.99,0.0,8.69,Delivered,Debit Card,5,Website,US-East,Standard,7,2025-01-04,2025-01-08,0,,,4.0,False,False,False,False,False
+100075,10123,20068,2025-01-05,1,38.99,0.2,,Delivered,Credit Card,6,Website,US-East,Standard,7,2025-01-06,2025-01-11,0,,,4.0,False,False,False,False,False
+100076,10065,20068,2025-01-12,1,40.16,0.0,9.19,Delivered,Debit Card,6,Website,US-East,Standard,7,2025-01-14,2025-01-18,0,,,5.0,False,False,False,False,False
+100077,10010,20084,2025-01-13,1,12.99,0.2,8.39,Delivered,Credit Card,5,Mobile App,ZA-Gauteng,Standard,9,2025-01-13,2025-01-18,0,,,4.0,False,False,False,False,False
+100078,10230,20017,2025-01-13,2,70.99,0.15,18.08,Delivered,PayPal,53,Website,US-Central,Express,3,2025-01-14,2025-03-07,0,,,3.0,True,False,True,False,False
+100079,10184,20038,2025-01-15,3,21.99,0.0,6.28,Delivered,PayPal,9,Mobile App,US-Central,Economy,10,2025-01-17,2025-01-24,0,,,3.0,False,False,False,False,False
+100080,10286,20071,2025-01-18,1,136.99,0.15,5.66,Returned,Credit Card,16,Website,ZA-Gauteng,Economy,12,2025-01-21,2025-02-03,1,2025-02-16,Arrived Too Late,1.0,True,False,False,False,False
+100081,10081,20042,2025-01-18,2,64.99,0.0,7.44,Delivered,Credit Card,9,Website,US-West,Standard,7,2025-01-19,2025-01-27,0,,,3.0,True,False,False,False,False
+100082,10192,20017,2025-01-18,2,70.99,0.1,7.81,Delivered,Credit Card,5,Mobile App,US-Central,Standard,7,2025-01-20,2025-01-23,0,,,4.0,False,False,False,False,False
+100083,10046,20080,2025-01-20,3,42.99,0.7,7.7,Delivered,PayPal,4,Website,EU-West,Standard,7,2025-01-20,2025-01-24,0,,,4.0,False,False,False,True,False
+100084,10220,20091,2025-01-23,3,64.99,0.0,0.0,Delivered,Debit Card,8,Website,US-Central,Economy,10,2025-01-25,2025-01-31,0,,,,False,False,False,False,False
+100085,10260,20011,2025-01-26,1,7.99,0.05,6.25,Delivered,Credit Card,5,Website,US-West,Standard,7,2025-01-26,2025-01-31,0,,,4.0,False,False,False,False,False
+100086,10292,20014,2025-01-29,2,172.99,0.1,0.0,Delivered,PayPal,6,Website,APAC-Sydney,Standard,9,2025-01-30,2025-02-04,0,,,4.0,False,False,False,False,False
+100087,10260,20043,2025-02-06,1,46.99,0.05,8.88,Delivered,Buy Now Pay Later,5,Mobile App,US-East,Standard,7,2025-02-08,2025-02-11,0,,,5.0,False,False,False,False,False
+100088,10109,20014,2025-02-09,2,172.99,0.0,0.0,Returned,Credit Card,15,Mobile App,ZA-Gauteng,Standard,9,2025-02-10,2025-02-24,1,2025-03-20,Damaged in Transit,1.0,True,False,False,False,False
+100089,10264,20018,2025-02-12,1,139.67,0.0,6.54,Delivered,Credit Card,6,Website,US-Central,Standard,7,2025-02-12,2025-02-18,0,,,,False,False,False,False,False
+100090,10248,20038,2025-02-20,1,22.65,0.0,9.42,Delivered,Credit Card,6,Website,EU-West,Standard,7,2025-02-22,2025-02-26,0,,,4.0,False,False,False,False,False
+100091,10187,20035,2025-02-22,1,50.43,0.0,5.82,Delivered,Credit Card,5,Website,US-East,Standard,7,2025-02-22,2025-02-27,0,,,,False,False,False,False,False
+100092,10268,20046,2025-02-26,1,61.79,0.0,6.68,Delivered,Debit Card,5,Website,US-West,Standard,7,2025-02-27,2025-03-03,0,,,5.0,False,False,False,False,False
+100093,10136,20059,2025-02-27,1,186.42,0.05,0.0,Returned,Credit Card,5,Mobile App,EU-West,Standard,7,2025-02-27,2025-03-04,1,2025-03-07,Damaged in Transit,4.0,False,False,False,False,False
+100094,10205,20034,2025-03-05,1,82.99,0.1,7.22,Returned,Unknown,5,Website,US-Central,Standard,7,2025-03-05,2025-03-10,1,2025-04-07,Wrong Size/Fit,3.0,False,False,False,False,False
+100095,10144,20059,2025-03-07,1,180.99,0.15,0.0,Returned,PayPal,7,Mobile App,EU-West,Standard,7,2025-03-07,2025-03-14,1,2025-03-31,Damaged in Transit,3.0,False,False,False,False,False
+100096,10057,20042,2025-03-09,2,64.99,0.2,9.22,Delivered,Debit Card,3,Website,US-Central,Standard,7,2025-03-09,2025-03-12,0,,,5.0,False,False,False,False,False
+100097,10046,20038,2025-03-10,1,21.33,0.05,9.25,Returned,Credit Card,5,Marketplace,EU-West,Standard,7,2025-03-10,2025-03-15,1,2025-03-24,Wrong Size/Fit,2.0,False,False,False,False,False
+100098,10054,20016,2025-03-10,1,46.99,0.15,7.76,Cancelled,Debit Card,,Website,US-Central,Standard,7,,,0,,,,,False,False,False,False
+100099,10052,20086,2025-03-13,1,81.47,0.0,4.13,Delivered,Debit Card,6,Marketplace,US-Central,Economy,10,2025-03-15,2025-03-19,0,,,3.0,False,False,False,False,False
+100100,10085,20030,2025-03-16,1,47.99,0.0,6.84,Delivered,Gift Card,5,Website,US-West,Standard,7,2025-03-17,2025-03-21,0,,,4.0,False,False,False,False,False
+100101,10261,20059,2025-03-18,2,180.99,0.2,0.0,Delivered,Credit Card,7,Website,APAC-Sydney,Economy,12,2025-03-20,2025-03-25,0,,,4.0,False,False,False,False,False
+100102,10167,20025,2025-03-18,1,35.99,0.0,6.78,Delivered,Bank Transfer,5,Marketplace,US-Central,Standard,7,2025-03-18,2025-03-23,0,,,,False,False,False,False,False
+100103,10212,20068,2025-03-21,1,38.99,0.0,14.39,Delivered,PayPal,2,Mobile App,US-Central,Express,3,2025-03-21,2025-03-23,0,,,,False,False,False,False,False
+100104,10134,20022,2025-03-23,2,100.99,0.0,0.0,Delivered,Debit Card,8,Mobile App,US-East,Standard,7,2025-03-26,2025-03-31,0,,,1.0,True,False,False,False,False
+100105,10196,20042,2025-03-23,38,64.99,0.1,0.0,Delivered,Buy Now Pay Later,6,Mobile App,ZA-Gauteng,Economy,12,2025-03-23,2025-03-29,0,,,4.0,False,True,False,False,False
+100106,10193,20084,2025-03-23,1,12.99,0.1,14.49,Delivered,PayPal,3,Mobile App,US-East,Express,3,2025-03-24,2025-03-26,0,,,,False,False,False,False,False
+100107,10089,20025,2025-03-27,1,35.99,0.0,5.8,Delivered,Gift Card,14,Website,EU-West,Standard,7,2025-03-30,2025-04-10,0,,,3.0,True,False,False,False,False
+100108,10197,20036,2025-03-27,1,236.99,0.05,0.0,Delivered,Credit Card,7,Website,US-Central,Economy,10,2025-03-29,2025-04-03,0,,,4.0,False,False,False,False,False
+100109,10212,20020,2025-03-28,1,29.99,0.0,7.47,Delivered,Debit Card,3,Website,US-Central,Standard,7,2025-03-29,2025-03-31,0,,,5.0,False,False,False,False,False
+100110,10202,20056,2025-03-28,1,163.99,0.0,17.58,Delivered,PayPal,2,Website,US-East,Express,3,2025-03-29,2025-03-30,0,,,,False,False,False,False,False
+100111,10074,20010,2025-03-30,1,124.99,0.0,6.62,Delivered,Debit Card,4,Mobile App,US-Central,Standard,7,2025-04-01,2025-04-03,0,,,5.0,False,False,False,False,False
+100112,10218,20011,2025-03-31,1,7.75,0.0,8.74,Delivered,PayPal,3,Marketplace,EU-West,Standard,7,2025-03-31,2025-04-03,0,,,5.0,False,False,False,False,False
+100113,10048,20100,2025-04-03,1,52.99,0.0,19.04,Delivered,Credit Card,4,Website,APAC-Sydney,Express,5,2025-04-03,2025-04-07,0,,,4.0,False,False,False,False,False
+100114,10015,20033,2025-04-03,1,22.3,0.2,8.95,Delivered,Credit Card,6,Mobile App,US-West,Standard,7,2025-04-05,2025-04-09,0,,,,False,False,False,False,False
+100115,10194,20038,2025-04-03,1,21.99,0.1,19.88,Delivered,Credit Card,3,Website,US-Central,Express,3,2025-04-03,2025-04-06,0,,,4.0,False,False,False,False,False
+100116,10090,20085,2025-04-06,1,36.99,0.15,8.96,Delivered,PayPal,4,Mobile App,US-West,Standard,7,2025-04-07,2025-04-10,0,,,4.0,False,False,False,False,False
+100117,10148,20006,2025-04-10,1,144.99,0.4,7.99,Returned,PayPal,3,Website,US-West,Standard,7,2025-04-11,2025-04-13,1,2025-05-07,Changed Mind,4.0,False,False,False,False,False
+100118,10009,20008,2025-04-12,1,32.99,0.4,6.95,Delivered,PayPal,5,Website,US-Central,Standard,7,2025-04-12,2025-04-17,0,,,5.0,False,False,False,False,False
+100119,10095,20030,2025-04-15,1,46.55,0.0,8.97,Delivered,Credit Card,13,Website,US-East,Standard,7,2025-04-16,2025-04-28,0,,,3.0,True,False,False,False,False
+100120,10001,20098,2025-04-16,1,35.01,0.1,8.5,Delivered,Credit Card,4,Website,US-Central,Standard,7,2025-04-17,2025-04-20,0,,,3.0,False,False,False,False,False
+100121,10154,20078,2025-04-16,1,35.99,0.1,18.9,Delivered,Debit Card,5,Website,US-East,Express,3,2025-04-19,2025-04-21,0,,,3.0,True,False,False,False,False
+100122,10132,20071,2025-04-17,1,136.99,0.15,8.14,Delivered,Buy Now Pay Later,6,Marketplace,US-West,Standard,7,2025-04-19,2025-04-23,0,,,4.0,False,False,False,False,False
+100123,10228,20034,2025-04-18,1,82.99,0.0,19.16,Delivered,Buy Now Pay Later,9,Marketplace,US-Central,Express,3,2025-04-20,2025-04-27,0,,,3.0,True,False,False,False,False
+100124,10098,20036,2025-04-20,1,229.88,0.15,0.0,Cancelled,Credit Card,,Mobile App,US-East,Standard,7,,,0,,,,,False,False,False,False
+100125,10247,20025,2025-04-21,2,35.99,0.1,13.84,Returned,PayPal,46,Mobile App,APAC-Sydney,Express,5,2025-04-22,2025-06-06,1,2025-06-15,Not Recorded,1.0,True,False,True,False,False
+100126,10180,20018,2025-04-21,1,143.99,0.15,7.11,Delivered,Bank Transfer,6,Website,US-West,Standard,7,2025-04-22,2025-04-27,0,,,5.0,False,False,False,False,False
+100127,10267,20038,2025-04-26,1,21.99,0.0,13.29,Delivered,Credit Card,1,Website,US-West,Express,3,2025-04-26,2025-04-27,0,,,4.0,False,False,False,False,False
+100128,10008,20093,2025-05-01,1,222.99,0.15,0.0,Delivered,Credit Card,4,Mobile App,EU-West,Standard,7,2025-05-02,2025-05-05,0,,,4.0,False,False,False,False,False
+100129,10276,20017,2025-05-03,1,70.99,0.0,6.98,Delivered,Credit Card,7,Website,US-West,Standard,7,2025-05-04,2025-05-10,0,,,4.0,False,False,False,False,False
+100130,10023,20057,2025-05-11,2,36.04,0.0,19.79,Delivered,Debit Card,3,Website,EU-West,Express,3,2025-05-13,2025-05-14,0,,,3.0,False,False,False,False,False
+100131,10258,20027,2025-05-11,1,25.99,0.0,9.28,Delivered,Credit Card,6,Website,US-East,Standard,7,2025-05-11,2025-05-17,0,,,,False,False,False,False,False
+100132,10141,20068,2025-05-12,2,40.16,0.15,8.1,Delivered,Debit Card,6,Website,EU-West,Standard,7,2025-05-12,2025-05-18,0,,,3.0,False,False,False,False,False
+100133,10019,20034,2025-05-13,1,82.99,0.15,4.06,Cancelled,Credit Card,,Mobile App,US-West,Economy,10,,,0,,,,,False,False,False,False
+100134,10107,20080,2025-05-14,1,42.99,0.0,6.15,Delivered,Debit Card,6,Website,US-West,Standard,7,2025-05-16,2025-05-20,0,,,,False,False,False,False,False
+100135,10086,20042,2025-05-17,42,64.99,0.0,151.13,Delivered,Debit Card,4,Marketplace,US-Central,Standard,7,2025-05-19,2025-05-21,0,,,5.0,False,True,False,False,True
+100136,10215,20092,2025-05-22,1,130.99,0.0,6.16,Returned,Debit Card,6,Mobile App,US-East,Standard,7,2025-05-22,2025-05-28,1,2025-06-20,Not as Described,2.0,False,False,False,False,False
+100137,10273,20040,2025-05-24,1,196.99,0.0,0.0,Delivered,Credit Card,6,Website,EU-West,Economy,10,2025-05-24,2025-05-30,0,,,3.0,False,False,False,False,False
+100138,10008,20078,2025-05-24,1,35.99,0.0,7.01,Delivered,Credit Card,5,Website,EU-West,Standard,7,2025-05-25,2025-05-29,0,,,,False,False,False,False,False
+100139,10229,20077,2025-05-26,2,28.99,0.1,6.43,Delivered,Bank Transfer,6,Website,ZA-Gauteng,Standard,9,2025-05-27,2025-06-01,0,,,4.0,False,False,False,False,False
+100140,10108,20064,2025-05-27,1,149.99,0.0,8.23,Delivered,Credit Card,4,Marketplace,US-Central,Standard,7,2025-05-28,2025-05-31,0,,,,False,False,False,False,False
+100141,10244,20036,2025-05-29,1,244.1,0.0,14.51,Returned,Buy Now Pay Later,3,Mobile App,US-Central,Express,3,2025-05-30,2025-06-01,1,2025-06-19,Defective,2.0,False,False,False,False,False
+100142,10012,20065,2025-06-01,1,109.99,0.0,5.04,Delivered,Debit Card,7,Website,US-West,Economy,10,2025-06-01,2025-06-08,0,,,4.0,False,False,False,False,False
+100143,10093,20025,2025-06-02,5,35.99,0.1,0.0,Delivered,Credit Card,4,Mobile App,APAC-Sydney,Standard,9,2025-06-04,2025-06-06,0,,,,False,False,False,False,False
+100144,10077,20017,2025-06-06,3,70.99,0.0,15.46,Delivered,Credit Card,3,Website,APAC-Sydney,Express,5,2025-06-07,2025-06-09,0,,,4.0,False,False,False,False,False
+100145,10187,20052,2025-06-22,4,55.99,0.0,0.0,Delivered,Credit Card,6,Mobile App,US-Central,Standard,7,2025-06-23,2025-06-28,0,,,4.0,False,False,False,False,False
+100146,10013,20034,2025-06-24,3,82.99,0.0,0.0,Delivered,PayPal,8,Mobile App,US-East,Economy,10,2025-06-24,2025-07-02,0,,,,False,False,False,False,False
+100147,10237,20046,2025-06-25,1,59.99,0.0,14.07,Delivered,Debit Card,3,Mobile App,EU-West,Express,3,2025-06-27,2025-06-28,0,,,,False,False,False,False,False
+100148,10158,20027,2025-06-27,1,25.99,0.1,7.21,Delivered,Debit Card,5,Website,EU-West,Standard,7,2025-06-28,2025-07-02,0,,,5.0,False,False,False,False,False
+100149,10055,20035,2025-06-27,1,50.43,0.0,5.04,Delivered,Debit Card,14,Mobile App,US-West,Economy,10,2025-06-29,2025-07-11,0,,,1.0,True,False,False,False,False
+100150,10209,20040,2025-07-04,1,196.99,0.0,18.62,Delivered,Debit Card,3,Website,ZA-Gauteng,Express,5,2025-07-06,2025-07-07,0,,,4.0,False,False,False,False,False
+100151,10182,20085,2025-07-04,1,36.99,0.0,8.47,Delivered,PayPal,4,Website,ZA-Gauteng,Standard,9,2025-07-06,2025-07-08,0,,,,False,False,False,False,False
+100152,10270,20017,2025-07-08,1,70.99,0.0,6.62,Delivered,Unknown,4,Website,US-East,Standard,7,2025-07-10,2025-07-12,0,,,,False,False,False,False,False
+100153,10278,20016,2025-07-08,1,46.99,0.0,13.51,Delivered,Debit Card,2,Website,US-East,Express,3,2025-07-09,2025-07-10,0,,,,False,False,False,False,False
+100154,10053,20006,2025-07-12,1,140.64,0.0,6.73,Cancelled,Unknown,,Marketplace,ZA-Gauteng,Standard,9,,,0,,,,,False,False,False,False
+100155,10222,20030,2025-07-12,2,47.99,0.0,6.82,Delivered,PayPal,5,Website,US-Central,Standard,7,2025-07-14,2025-07-17,0,,,4.0,False,False,False,False,False
+100156,10104,20020,2025-07-13,3,29.09,0.1,8.54,Returned,Debit Card,6,Marketplace,US-East,Standard,7,2025-07-14,2025-07-19,1,2025-08-02,Changed Mind,,False,False,False,False,False
+100157,10042,20037,2025-07-14,1,37.99,0.1,7.88,Returned,Debit Card,4,Website,US-Central,Standard,7,2025-07-15,2025-07-18,1,2025-07-20,Wrong Size/Fit,3.0,False,False,False,False,False
+100158,10012,20025,2025-07-15,1,34.91,0.15,8.94,Returned,PayPal,4,Website,US-Central,Standard,7,2025-07-16,2025-07-19,1,2025-07-23,Defective,,False,False,False,False,False
+100159,10119,20027,2025-07-23,1,25.21,0.2,8.56,Delivered,Debit Card,13,Website,US-West,Standard,7,2025-07-26,2025-08-05,0,,,,True,False,False,False,False
+100160,10128,20042,2025-07-23,3,64.99,0.2,0.0,Delivered,PayPal,5,Website,US-West,Standard,7,2025-07-24,2025-07-28,0,,,5.0,False,False,False,False,False
+100161,10151,20017,2025-07-25,1,73.12,0.2,5.85,Delivered,Credit Card,4,Marketplace,US-Central,Standard,7,2025-07-27,2025-07-29,0,,,,False,False,False,False,False
+100162,10240,20052,2025-07-26,2,55.99,0.2,7.07,Delivered,Buy Now Pay Later,8,Mobile App,ZA-Gauteng,Standard,9,2025-07-26,2025-08-03,0,,,5.0,False,False,False,False,False
+100163,10287,20002,2025-07-26,3,261.61,0.0,0.0,Delivered,PayPal,6,Mobile App,US-Central,Standard,7,2025-07-28,2025-08-01,0,,,,False,False,False,False,False
+100164,10266,20062,2025-07-31,2,77.99,0.2,9.78,Delivered,Bank Transfer,5,Website,APAC-Sydney,Standard,9,2025-07-31,2025-08-05,0,,,5.0,False,False,False,False,False
+100165,10211,20017,2025-08-04,1,70.99,0.15,6.53,Delivered,Credit Card,4,Website,US-Central,Standard,7,2025-08-06,2025-08-08,0,,,3.0,False,False,False,False,False
+100166,10166,20057,2025-08-06,3,34.99,0.25,7.77,Delivered,PayPal,6,Mobile App,APAC-Sydney,Standard,9,2025-08-06,2025-08-12,0,,,4.0,False,False,False,False,False
+100167,10022,20028,2025-08-06,3,70.99,0.0,0.0,Cancelled,PayPal,,Website,US-West,Standard,7,,,0,,,,,False,False,False,False
+100168,10217,20027,2025-08-10,5,25.21,0.05,10.38,Delivered,Buy Now Pay Later,7,Website,ZA-Gauteng,Standard,9,2025-08-12,2025-08-17,0,,,4.0,False,False,False,False,False
+100169,10140,20085,2025-08-11,2,36.99,0.0,19.62,Delivered,PayPal,2,Website,US-East,Express,3,2025-08-11,2025-08-13,0,,,4.0,False,False,False,False,False
+100170,10196,20020,2025-08-13,1,29.99,0.15,8.84,Delivered,Credit Card,7,Mobile App,ZA-Gauteng,Standard,9,2025-08-15,2025-08-20,0,,,5.0,False,False,False,False,False
+100171,10155,20088,2025-08-14,1,17.99,0.0,13.3,Delivered,Credit Card,3,Website,US-West,Express,3,2025-08-14,2025-08-17,0,,,4.0,False,False,False,False,False
+100172,10113,20076,2025-08-14,2,60.99,0.2,8.68,Delivered,Credit Card,4,Mobile App,US-West,Standard,7,2025-08-14,2025-08-18,0,,,5.0,False,False,False,False,False
+100173,10276,20090,2025-08-16,2,71.99,0.1,9.41,Delivered,Unknown,5,Website,US-West,Standard,7,2025-08-16,2025-08-21,0,,,,False,False,False,False,False
+100174,10027,20006,2025-08-17,1,144.99,0.0,9.07,Delivered,Gift Card,5,Website,US-West,Standard,7,2025-08-19,2025-08-22,0,,,,False,False,False,False,False
+100175,10269,20030,2025-08-18,1,49.43,0.15,5.57,Delivered,Debit Card,11,Mobile App,US-East,Economy,10,2025-08-22,2025-08-29,0,,,,True,False,False,False,False
+100176,10244,20017,2025-08-20,1,70.99,0.0,6.9,Delivered,Buy Now Pay Later,6,Mobile App,US-East,Standard,7,2025-08-21,2025-08-26,0,,,,False,False,False,False,False
+100177,10236,20017,2025-08-20,1,70.99,0.1,7.46,Delivered,Debit Card,4,Website,US-West,Standard,7,2025-08-22,2025-08-24,0,,,5.0,False,False,False,False,False
+100178,10126,20030,2025-08-22,2,47.99,0.0,6.16,Returned,Credit Card,7,Website,US-West,Standard,7,2025-08-23,2025-08-29,1,2025-09-07,Not as Described,4.0,False,False,False,False,False
+100179,10166,20016,2025-08-24,51,46.99,0.3,0.0,Returned,Credit Card,14,Marketplace,APAC-Sydney,Standard,9,2025-08-26,2025-09-07,1,2025-10-03,Wrong Item Sent,2.0,True,True,False,False,False
+100180,10271,20042,2025-08-29,50,64.99,0.2,0.0,Delivered,PayPal,5,Mobile App,US-Central,Standard,7,2025-08-30,2025-09-03,0,,,5.0,False,True,False,False,False
+100181,10233,20064,2025-08-29,1,154.49,0.0,0.0,Returned,Credit Card,5,Mobile App,US-Central,Standard,7,2025-08-29,2025-09-03,1,2025-09-30,Damaged in Transit,,False,False,False,False,False
+100182,10225,20034,2025-08-29,2,80.5,0.15,7.18,Delivered,Debit Card,3,Website,US-West,Standard,7,2025-08-31,2025-09-01,0,,,,False,False,False,False,False
+100183,10179,20020,2025-08-30,2,29.09,0.15,7.21,Delivered,Credit Card,7,Website,US-West,Standard,7,2025-08-30,2025-09-06,0,,,5.0,False,False,False,False,False
+100184,10229,20008,2025-08-31,1,32.99,0.0,,Delivered,Credit Card,4,Mobile App,ZA-Gauteng,Express,5,2025-09-01,2025-09-04,0,,,,False,False,False,False,False
+100185,10039,20026,2025-08-31,1,78.99,0.0,7.38,Returned,Debit Card,5,Website,EU-West,Standard,7,2025-08-31,2025-09-05,1,2025-09-12,Defective,,False,False,False,False,False
+100186,10074,20012,2025-09-02,1,67.99,0.1,6.21,Delivered,Debit Card,12,Website,US-West,Standard,7,2025-09-04,2025-09-14,0,,,2.0,True,False,False,False,False
+100187,10176,20097,2025-09-05,2,28.99,0.0,6.18,Delivered,Debit Card,6,Marketplace,US-East,Standard,7,2025-09-07,2025-09-11,0,,,,False,False,False,False,False
+100188,10058,20017,2025-09-05,4,70.99,0.0,0.0,Returned,Debit Card,4,Mobile App,US-West,Standard,7,2025-09-06,2025-09-09,1,2025-09-24,Damaged in Transit,3.0,False,False,False,False,False
+100189,10211,20084,2025-09-06,2,12.99,0.1,6.42,Delivered,PayPal,6,Marketplace,US-West,Standard,7,2025-09-08,2025-09-12,0,,,4.0,False,False,False,False,False
+100190,10080,20030,2025-09-09,3,47.99,0.0,16.23,Delivered,Credit Card,3,Mobile App,US-West,Express,3,2025-09-11,2025-09-12,0,,,5.0,False,False,False,False,False
+100191,10153,20038,2025-09-13,1,21.99,0.0,18.8,Delivered,PayPal,4,Mobile App,APAC-Sydney,Express,5,2025-09-15,2025-09-17,0,,,,False,False,False,False,False
+100192,10259,20040,2025-09-13,1,196.99,0.1,0.0,Returned,Gift Card,6,Marketplace,US-Central,Standard,7,2025-09-13,2025-09-19,1,2025-10-02,Wrong Size/Fit,3.0,False,False,False,False,False
+100193,10094,20029,2025-09-13,3,78.56,0.0,13.38,Delivered,Gift Card,7,Website,ZA-Gauteng,Express,5,2025-09-14,2025-09-20,0,,,3.0,True,False,False,False,False
+100194,10289,20017,2025-09-16,1,70.99,0.0,4.13,Delivered,Debit Card,9,Website,US-East,Economy,10,2025-09-16,2025-09-25,0,,,,False,False,False,False,False
+100195,10264,20002,2025-09-16,1,261.61,0.15,0.0,Delivered,Credit Card,5,Website,US-Central,Standard,7,2025-09-18,2025-09-21,0,,,,False,False,False,False,False
+100196,10042,20024,2025-09-21,1,119.99,0.5,12.73,Delivered,Debit Card,5,Mobile App,US-Central,Express,3,2025-09-25,2025-09-26,0,,,,True,False,False,True,False
+100197,10143,20011,2025-09-21,3,7.99,0.1,9.79,Delivered,Debit Card,6,Website,ZA-Gauteng,Standard,9,2025-09-22,2025-09-27,0,,,5.0,False,False,False,False,False
+100198,10143,20038,2025-09-21,1,21.33,0.0,7.64,Delivered,PayPal,10,Website,ZA-Gauteng,Standard,9,2025-09-25,2025-10-01,0,,,3.0,True,False,False,False,False
+100199,10118,20030,2025-09-23,1,47.99,0.2,8.72,Returned,Debit Card,14,Website,US-Central,Standard,7,2025-09-25,2025-10-07,1,2025-11-01,Not as Described,1.0,True,False,False,False,False
+100200,10207,20018,2025-09-28,1,143.99,0.15,9.39,Delivered,Credit Card,5,Website,US-East,Standard,7,2025-09-29,2025-10-03,0,,,4.0,False,False,False,False,False
+100201,10039,20075,2025-10-01,1,117.99,0.0,7.28,Delivered,Bank Transfer,6,Marketplace,EU-West,Standard,7,2025-10-01,2025-10-07,0,,,,False,False,False,False,False
+100202,10071,20038,2025-10-01,1,21.99,0.0,7.21,Delivered,PayPal,4,Website,US-West,Standard,7,2025-10-03,2025-10-05,0,,,5.0,False,False,False,False,False
+100203,10263,20070,2025-10-02,1,28.99,0.0,5.86,Delivered,Credit Card,7,Website,APAC-Sydney,Standard,9,2025-10-03,2025-10-09,0,,,,False,False,False,False,False
+100204,10149,20090,2025-10-03,1,71.99,0.05,6.63,Delivered,Credit Card,5,Website,US-West,Standard,7,2025-10-03,2025-10-08,0,,,,False,False,False,False,False
+100205,10273,20034,2025-10-05,4,82.99,0.0,0.0,Delivered,PayPal,4,Mobile App,EU-West,Standard,7,2025-10-05,2025-10-09,0,,,5.0,False,False,False,False,False
+100206,10300,20036,2025-10-06,2,236.99,0.15,0.0,Delivered,Credit Card,9,Website,US-Central,Economy,10,2025-10-06,2025-10-15,0,,,4.0,False,False,False,False,False
+100207,10274,20037,2025-10-11,1,37.99,0.0,8.29,Delivered,Debit Card,3,Website,US-Central,Standard,7,2025-10-12,2025-10-14,0,,,4.0,False,False,False,False,False
+100208,10024,20023,2025-10-11,1,14.99,0.2,9.43,Delivered,Unknown,4,Website,US-Central,Standard,7,2025-10-13,2025-10-15,0,,,5.0,False,False,False,False,False
+100209,10031,20054,2025-10-12,1,19.56,0.0,15.22,Cancelled,Credit Card,,Mobile App,US-West,Express,3,,,0,,,,,False,False,False,False
+100210,10160,20049,2025-10-13,2,38.99,0.1,17.13,Cancelled,Buy Now Pay Later,,Website,US-East,Express,3,,,0,,,,,False,False,False,False
+100211,10210,20068,2025-10-16,1,38.99,0.05,7.39,Delivered,Bank Transfer,6,Mobile App,US-Central,Standard,7,2025-10-17,2025-10-22,0,,,4.0,False,False,False,False,False
+100212,10019,20017,2025-10-16,1,70.99,0.1,5.72,Delivered,Buy Now Pay Later,5,Website,US-Central,Standard,7,2025-10-17,2025-10-21,0,,,5.0,False,False,False,False,False
+100213,10083,20030,2025-10-17,2,47.99,0.0,8.71,Delivered,Credit Card,4,Website,US-Central,Standard,7,2025-10-18,2025-10-21,0,,,,False,False,False,False,False
+100214,10174,20092,2025-10-20,1,130.99,0.0,6.82,Delivered,Debit Card,4,Website,US-Central,Standard,7,2025-10-21,2025-10-24,0,,,,False,False,False,False,False
+100215,10186,20071,2025-10-20,3,136.99,0.15,0.0,Delivered,PayPal,4,Marketplace,APAC-Sydney,Standard,9,2025-10-21,2025-10-24,0,,,5.0,False,False,False,False,False
+100216,10110,20035,2025-10-21,1,51.99,0.0,19.48,Returned,Bank Transfer,9,Mobile App,ZA-Gauteng,Express,5,2025-10-22,2025-10-30,1,2025-11-27,Arrived Too Late,2.0,True,False,False,False,False
+100217,10097,20044,2025-10-21,1,60.99,0.0,6.03,Delivered,Debit Card,6,Website,US-East,Standard,7,2025-10-22,2025-10-27,0,,,,False,False,False,False,False
+100218,10295,20054,2025-10-22,3,18.99,0.0,13.03,Returned,PayPal,2,Website,US-Central,Express,3,2025-10-23,2025-10-24,1,2025-11-13,Wrong Size/Fit,4.0,False,False,False,False,False
+100219,10227,20084,2025-10-24,1,12.99,0.05,6.42,Delivered,PayPal,12,Mobile App,ZA-Gauteng,Standard,9,2025-10-25,2025-11-05,0,,,3.0,True,False,False,False,False
+100220,10136,20012,2025-10-25,1,67.99,0.0,7.57,Delivered,Bank Transfer,6,Website,EU-West,Standard,7,2025-10-26,2025-10-31,0,,,4.0,False,False,False,False,False
+100221,10254,20020,2025-10-25,3,30.89,0.1,6.33,Returned,PayPal,11,Website,US-Central,Economy,10,2025-10-28,2025-11-05,1,2025-11-07,Defective,2.0,True,False,False,False,False
+100222,10206,20060,2025-10-26,4,54.99,0.05,0.0,Delivered,Buy Now Pay Later,8,Website,US-Central,Standard,7,2025-10-28,2025-11-03,0,,,4.0,True,False,False,False,False
+100223,10111,20087,2025-10-26,2,27.15,0.0,5.21,Delivered,Debit Card,5,Mobile App,US-Central,Economy,10,2025-10-26,2025-10-31,0,,,,False,False,False,False,False
+100224,10092,20093,2025-10-28,1,222.99,0.1,0.0,Delivered,Debit Card,6,Website,EU-West,Standard,7,2025-10-30,2025-11-03,0,,,5.0,False,False,False,False,False
+100225,10195,20036,2025-10-29,3,236.99,0.1,0.0,Returned,Debit Card,6,Website,APAC-Sydney,Standard,9,2025-10-30,2025-11-04,1,2025-11-06,Wrong Size/Fit,,False,False,False,False,False
+100226,10290,20012,2025-10-31,2,67.99,0.0,9.53,Delivered,Buy Now Pay Later,6,Website,US-West,Standard,7,2025-11-02,2025-11-06,0,,,4.0,False,False,False,False,False
+100227,10091,20005,2025-10-31,1,65.91,0.1,18.09,Delivered,Buy Now Pay Later,2,Mobile App,EU-West,Express,3,2025-11-01,2025-11-02,0,,,,False,False,False,False,False
+100228,10080,20048,2025-11-01,1,50.99,0.15,4.44,Delivered,PayPal,7,Mobile App,US-East,Economy,10,2025-11-03,2025-11-08,0,,,5.0,False,False,False,False,False
+100229,10188,20006,2025-11-09,1,144.99,0.1,157.6,Delivered,Credit Card,5,Marketplace,EU-West,Standard,7,2025-11-09,2025-11-14,0,,,,False,False,False,False,True
+100230,10125,20060,2025-11-09,2,54.99,0.05,6.09,Delivered,PayPal,7,Mobile App,US-East,Economy,10,2025-11-10,2025-11-16,0,,,4.0,False,False,False,False,False
+100231,10282,20084,2025-11-09,1,12.99,0.25,8.04,Delivered,Credit Card,10,Website,US-East,Standard,7,2025-11-11,2025-11-19,0,,,2.0,True,False,False,False,False
+100232,10167,20011,2025-11-10,1,7.99,0.2,6.23,Delivered,Credit Card,5,Website,US-East,Standard,7,2025-11-10,2025-11-15,0,,,,False,False,False,False,False
+100233,10234,20043,2025-11-11,1,46.99,0.05,3.64,Delivered,PayPal,12,Website,US-East,Economy,10,2025-11-12,2025-11-23,0,,,3.0,True,False,False,False,False
+100234,10147,20036,2025-11-11,4,236.99,0.15,0.0,Returned,Credit Card,6,Mobile App,US-East,Standard,7,2025-11-11,2025-11-17,1,2025-12-10,Wrong Size/Fit,3.0,False,False,False,False,False
+100235,10265,20018,2025-11-12,2,143.99,0.2,0.0,Delivered,Debit Card,4,Website,US-East,Standard,7,2025-11-14,2025-11-16,0,,,5.0,False,False,False,False,False
+100236,10271,20081,2025-11-12,1,43.64,0.0,8.93,Delivered,Debit Card,5,Website,US-West,Standard,7,2025-11-13,2025-11-17,0,,,5.0,False,False,False,False,False
+100237,10287,20073,2025-11-13,3,41.7,0.25,8.23,Returned,PayPal,4,Mobile App,US-West,Standard,7,2025-11-15,2025-11-17,1,2025-12-09,Defective,3.0,False,False,False,False,False
+100238,10221,20046,2025-11-14,1,59.99,0.1,8.42,Cancelled,Debit Card,,Mobile App,US-East,Standard,7,,,0,,,,,False,False,False,False
+100239,10245,20092,2025-11-15,1,130.99,0.2,6.57,Delivered,PayPal,5,Marketplace,US-Central,Standard,7,2025-11-16,2025-11-20,0,,,5.0,False,False,False,False,False
+100240,10283,20049,2025-11-16,3,38.99,0.1,6.3,Returned,Debit Card,14,Website,US-Central,Economy,10,2025-11-20,2025-11-30,1,2025-12-03,Arrived Too Late,3.0,True,False,False,False,False
+100241,10133,20029,2025-11-17,1,80.99,0.2,4.21,Delivered,PayPal,9,Website,US-Central,Economy,10,2025-11-18,2025-11-26,0,,,,False,False,False,False,False
+100242,10177,20035,2025-11-17,5,51.99,0.1,13.3,Returned,Debit Card,2,Website,US-Central,Express,3,2025-11-17,2025-11-19,1,2025-12-01,Wrong Size/Fit,,False,False,False,False,False
+100243,10252,20030,2025-11-18,1,47.99,0.3,9.28,Delivered,Credit Card,14,Mobile App,US-West,Standard,7,2025-11-22,2025-12-02,0,,,2.0,True,False,False,False,False
+100244,10178,20036,2025-11-18,1,236.99,0.0,17.07,Returned,Credit Card,2,Website,US-East,Express,3,2025-11-19,2025-11-20,1,2025-12-13,Wrong Size/Fit,3.0,False,False,False,False,False
+100245,10192,20005,2025-11-20,4,63.99,0.15,0.0,Delivered,Credit Card,4,Website,US-East,Standard,7,2025-11-20,2025-11-24,0,,,4.0,False,False,False,False,False
+100246,10051,20030,2025-11-21,28,47.99,0.4,0.0,Returned,Credit Card,11,Mobile App,APAC-Sydney,Standard,9,2025-11-24,2025-12-02,1,2025-12-25,Arrived Too Late,2.0,True,True,False,False,False
+100247,10215,20068,2025-11-22,1,37.82,0.2,8.9,Delivered,Credit Card,5,Mobile App,US-East,Standard,7,2025-11-23,2025-11-27,0,,,,False,False,False,False,False
+100248,10197,20020,2025-11-22,2,29.09,0.1,7.49,Delivered,Buy Now Pay Later,13,Website,US-Central,Standard,7,2025-11-23,2025-12-05,0,,,2.0,True,False,False,False,False
+100249,10140,20079,2025-11-23,3,47.99,0.15,9.09,Delivered,Debit Card,6,Mobile App,US-East,Standard,7,2025-11-24,2025-11-29,0,,,4.0,False,False,False,False,False
+100250,10089,20029,2025-11-23,1,80.99,0.25,7.29,Returned,PayPal,49,Website,EU-West,Standard,7,2025-11-24,2026-01-11,1,2026-01-27,Wrong Size/Fit,,True,False,True,False,False
+100251,10109,20004,2025-11-24,2,81.47,0.3,7.0,Returned,Credit Card,46,Marketplace,ZA-Gauteng,Standard,9,2025-11-26,2026-01-09,1,2026-02-06,Defective,,True,False,True,False,False
+100252,10105,20022,2025-11-24,3,100.99,0.15,20.8,Delivered,Credit Card,3,Website,ZA-Gauteng,Express,5,2025-11-25,2025-11-27,0,,,,False,False,False,False,False
+100253,10169,20027,2025-11-24,1,25.99,0.0,6.22,Delivered,PayPal,4,Website,EU-West,Standard,7,2025-11-24,2025-11-28,0,,,4.0,False,False,False,False,False
+100254,10038,20082,2025-11-24,3,32.99,0.05,8.39,Delivered,Credit Card,6,Marketplace,US-East,Standard,7,2025-11-24,2025-11-30,0,,,,False,False,False,False,False
+100255,10213,20032,2025-11-25,1,136.76,0.1,5.61,Delivered,Debit Card,6,Website,US-East,Standard,7,2025-11-26,2025-12-01,0,,,3.0,False,False,False,False,False
+100256,10025,20003,2025-11-25,3,51.99,0.2,6.64,Returned,Buy Now Pay Later,25,Mobile App,US-East,Standard,7,2025-11-29,2025-12-20,1,2025-12-27,Defective,1.0,True,False,True,False,False
+100257,10199,20003,2025-11-25,2,51.99,0.1,18.87,Delivered,Credit Card,9,Website,US-East,Express,3,2025-11-27,2025-12-04,0,,,3.0,True,False,False,False,False
+100258,10174,20030,2025-11-26,2,47.99,0.0,9.86,Cancelled,PayPal,,Mobile App,US-Central,Standard,7,,,0,,,,,False,False,False,False
+100259,10130,20030,2025-11-26,1,47.99,0.1,4.4,Cancelled,Buy Now Pay Later,,Website,US-Central,Economy,10,,,0,,,,,False,False,False,False
+100260,10130,20035,2025-11-27,3,51.99,0.1,15.49,Delivered,Credit Card,2,Mobile App,US-Central,Express,3,2025-11-27,2025-11-29,0,,,,False,False,False,False,False
+100261,10171,20017,2025-11-27,1,70.99,0.2,169.68,Delivered,Buy Now Pay Later,8,Mobile App,US-West,Standard,7,2025-11-30,2025-12-05,0,,,2.0,True,False,False,False,True
+100262,10080,20014,2025-11-28,2,178.18,0.1,0.0,Returned,Debit Card,7,Website,US-West,Economy,10,2025-11-28,2025-12-05,1,2025-12-20,Defective,3.0,False,False,False,False,False
+100263,10122,20092,2025-11-28,3,130.99,0.25,0.0,Delivered,Debit Card,4,Website,US-Central,Standard,7,2025-11-28,2025-12-02,0,,,4.0,False,False,False,False,False
+100264,10221,20036,2025-11-28,2,236.99,0.4,0.0,Delivered,Debit Card,11,Website,US-West,Standard,7,2025-12-02,2025-12-09,0,,,3.0,True,False,False,False,False
+100265,10106,20010,2025-11-29,1,124.99,0.1,18.66,Delivered,PayPal,4,Website,ZA-Gauteng,Express,5,2025-11-29,2025-12-03,0,,,5.0,False,False,False,False,False
+100266,10104,20067,2025-11-29,1,76.99,0.1,5.73,Delivered,Credit Card,5,Mobile App,US-West,Standard,7,2025-11-30,2025-12-04,0,,,5.0,False,False,False,False,False
+100267,10044,20100,2025-11-30,1,52.99,0.2,3.64,Delivered,Debit Card,5,Mobile App,US-East,Economy,10,2025-12-01,2025-12-05,0,,,4.0,False,False,False,False,False
+100268,10080,20057,2025-11-30,1,34.99,0.1,7.65,Returned,Debit Card,10,Mobile App,US-Central,Standard,7,2025-12-04,2025-12-10,1,2025-12-16,Changed Mind,,True,False,False,False,False
+100269,10066,20034,2025-11-30,1,82.99,0.1,5.72,Returned,Debit Card,13,Website,US-West,Economy,10,2025-12-01,2025-12-13,1,2025-12-25,Not as Described,1.0,True,False,False,False,False
+100270,10253,20030,2025-11-30,1,46.55,0.15,18.59,Delivered,Debit Card,2,Mobile App,US-Central,Express,3,2025-11-30,2025-12-02,0,,,4.0,False,False,False,False,False
+100271,10191,20025,2025-11-30,1,35.99,0.1,7.14,Delivered,Debit Card,5,Website,US-Central,Standard,7,2025-12-01,2025-12-05,0,,,4.0,False,False,False,False,False
+100272,10213,20004,2025-12-01,2,83.99,0.1,0.0,Returned,Debit Card,3,Website,US-Central,Standard,7,2025-12-03,2025-12-04,1,2025-12-06,Wrong Item Sent,3.0,False,False,False,False,False
+100273,10159,20068,2025-12-01,2,37.82,0.2,8.27,Returned,PayPal,4,Mobile App,EU-West,Standard,7,2025-12-02,2025-12-05,1,2025-12-21,Damaged in Transit,,False,False,False,False,False
+100274,10005,20063,2025-12-02,2,20.99,0.15,7.48,Returned,Buy Now Pay Later,5,Mobile App,EU-West,Standard,7,2025-12-02,2025-12-07,1,2025-12-12,Defective,3.0,False,False,False,False,False
+100275,10257,20019,2025-12-03,1,19.99,0.3,12.49,Delivered,Debit Card,2,Website,US-Central,Express,3,2025-12-04,2025-12-05,0,,,3.0,False,False,False,False,False
+100276,10163,20038,2025-12-04,2,21.99,0.05,5.18,Delivered,Credit Card,8,Mobile App,US-East,Economy,10,2025-12-04,2025-12-12,0,,,,False,False,False,False,False
+100277,10113,20089,2025-12-06,1,239.58,0.0,0.0,Cancelled,Credit Card,,Marketplace,US-East,Standard,7,,,0,,,,,False,False,False,False
+100278,10181,20087,2025-12-06,1,27.99,0.0,5.98,Delivered,PayPal,9,Website,EU-West,Economy,10,2025-12-07,2025-12-15,0,,,4.0,False,False,False,False,False
+100279,10076,20029,2025-12-06,1,80.99,0.0,9.48,Cancelled,Credit Card,,Mobile App,US-Central,Standard,7,,,0,,,,,False,False,False,False
+100280,10177,20037,2025-12-07,1,37.99,0.0,6.45,Delivered,Buy Now Pay Later,10,Website,US-East,Standard,7,2025-12-08,2025-12-17,0,,,2.0,True,False,False,False,False
+100281,10253,20025,2025-12-08,1,35.99,0.15,8.26,Delivered,Debit Card,5,Website,US-Central,Standard,7,2025-12-08,2025-12-13,0,,,5.0,False,False,False,False,False
+100282,10164,20053,2025-12-09,1,77.99,0.15,5.85,Returned,PayPal,8,Website,EU-West,Standard,7,2025-12-11,2025-12-17,1,2026-01-01,Arrived Too Late,3.0,True,False,False,False,False
+100283,10067,20008,2025-12-10,2,33.98,0.3,8.45,Delivered,PayPal,5,Website,ZA-Gauteng,Standard,9,2025-12-11,2025-12-15,0,,,4.0,False,False,False,False,False
+100284,10137,20034,2025-12-11,1,82.99,0.05,9.3,Returned,Credit Card,14,Mobile App,EU-West,Standard,7,2025-12-14,2025-12-25,1,2026-01-06,Arrived Too Late,,True,False,False,False,False
+100285,10293,20038,2025-12-11,2,21.99,0.1,20.29,Delivered,Credit Card,2,Mobile App,US-West,Express,3,2025-12-12,2025-12-13,0,,,3.0,False,False,False,False,False
+100286,10084,20019,2025-12-11,1,19.99,0.2,13.95,Delivered,Debit Card,2,Mobile App,US-Central,Express,3,2025-12-12,2025-12-13,0,,,,False,False,False,False,False
+100287,10066,20023,2025-12-12,2,14.99,0.1,9.56,Returned,Credit Card,57,Marketplace,US-Central,Standard,7,2025-12-14,2026-02-07,1,2026-03-01,Arrived Too Late,,True,False,True,False,False
+100288,10116,20038,2025-12-12,1,21.99,0.2,16.33,Delivered,Credit Card,2,Website,US-Central,Express,3,2025-12-12,2025-12-14,0,,,5.0,False,False,False,False,False
+100289,10137,20072,2025-12-13,2,12.99,0.15,8.82,Cancelled,PayPal,,Mobile App,EU-West,Standard,7,,,0,,,,,False,False,False,False
+100290,10206,20092,2025-12-13,3,130.99,0.3,14.82,Returned,Debit Card,2,Website,US-West,Express,3,2025-12-14,2025-12-15,1,2025-12-28,Changed Mind,3.0,False,False,False,False,False
+100291,10268,20049,2025-12-14,3,38.99,0.1,8.5,Delivered,Credit Card,3,Mobile App,US-West,Standard,7,2025-12-16,2025-12-17,0,,,5.0,False,False,False,False,False
+100292,10244,20056,2025-12-14,1,163.99,0.2,5.71,Delivered,Buy Now Pay Later,6,Website,US-West,Standard,7,2025-12-14,2025-12-20,0,,,4.0,False,False,False,False,False
+100293,10274,20016,2025-12-17,2,48.4,0.2,5.51,Cancelled,Debit Card,,Website,US-West,Economy,10,,,0,,,,,False,False,False,False
+100294,10109,20069,2025-12-18,27,56.99,0.0,0.0,Cancelled,Buy Now Pay Later,,Mobile App,ZA-Gauteng,Economy,12,,,0,,,,,True,False,False,False
+100295,10024,20025,2025-12-19,1,35.99,0.25,19.08,Delivered,Debit Card,2,Mobile App,US-East,Express,3,2025-12-20,2025-12-21,0,,,5.0,False,False,False,False,False
+100296,10140,20033,2025-12-19,56,22.99,0.15,0.0,Delivered,Bank Transfer,11,Website,US-West,Economy,10,2025-12-22,2025-12-30,0,,,4.0,True,True,False,False,False
+100297,10229,20100,2025-12-21,1,52.99,0.0,3.84,Delivered,Debit Card,19,Mobile App,ZA-Gauteng,Economy,12,2025-12-22,2026-01-09,0,,,3.0,True,False,False,False,False
+100298,10026,20017,2025-12-21,1,68.86,0.2,6.25,Returned,PayPal,11,Website,US-West,Standard,7,2025-12-25,2026-01-01,1,2026-01-22,Arrived Too Late,2.0,True,False,False,False,False
+100299,10108,20030,2025-12-22,2,49.43,0.25,20.08,Delivered,Bank Transfer,7,Website,US-East,Express,3,2025-12-24,2025-12-29,0,,,4.0,True,False,False,False,False
+100300,10260,20060,2025-12-22,1,54.99,0.15,4.63,Delivered,Credit Card,6,Website,US-East,Economy,10,2025-12-23,2025-12-28,0,,,,False,False,False,False,False
+100301,10217,20025,2025-12-23,3,35.99,0.15,7.87,Delivered,Buy Now Pay Later,11,Mobile App,ZA-Gauteng,Standard,9,2025-12-27,2026-01-03,0,,,4.0,True,False,False,False,False
+100302,10034,20016,2025-12-23,4,46.99,0.1,17.25,Delivered,PayPal,6,Website,ZA-Gauteng,Express,5,2025-12-25,2025-12-29,0,,,3.0,True,False,False,False,False
+100303,10111,20088,2025-12-24,1,17.99,0.4,4.1,Delivered,PayPal,9,Mobile App,US-Central,Economy,10,2025-12-26,2026-01-02,0,,,4.0,False,False,False,False,False
+100304,10041,20012,2025-12-24,2,67.99,0.1,9.26,Delivered,PayPal,5,Mobile App,US-Central,Standard,7,2025-12-26,2025-12-29,0,,,4.0,False,False,False,False,False
+100305,10203,20057,2025-12-25,1,34.99,0.15,6.6,Delivered,Debit Card,4,Website,APAC-Sydney,Standard,9,2025-12-25,2025-12-29,0,,,4.0,False,False,False,False,False
+100306,10284,20023,2025-12-26,1,14.99,0.0,7.88,Delivered,PayPal,4,Mobile App,US-East,Standard,7,2025-12-28,2025-12-30,0,,,,False,False,False,False,False
+100307,10158,20025,2025-12-26,2,35.99,0.1,6.03,Delivered,Gift Card,5,Marketplace,EU-West,Standard,7,2025-12-28,2025-12-31,0,,,,False,False,False,False,False
+100308,10269,20047,2025-12-27,1,86.99,0.4,7.36,Delivered,PayPal,6,Website,US-West,Standard,7,2025-12-29,2026-01-02,0,,,,False,False,False,False,False
+100309,10112,20093,2025-12-27,1,222.99,0.1,0.0,Delivered,Debit Card,9,Mobile App,US-West,Standard,7,2025-12-31,2026-01-05,0,,,4.0,True,False,False,False,False
+100310,10096,20020,2025-12-30,2,29.99,0.25,8.18,Delivered,PayPal,6,Marketplace,US-West,Standard,7,2026-01-01,2026-01-05,0,,,4.0,False,False,False,False,False
+100311,10138,20036,2025-12-30,1,229.88,0.2,0.0,Returned,Debit Card,16,Website,EU-West,Economy,10,2026-01-01,2026-01-15,1,2026-01-30,Changed Mind,,True,False,False,False,False
+100312,10296,20017,2025-12-31,1,73.12,0.2,5.69,Delivered,Debit Card,4,Mobile App,US-West,Standard,7,2026-01-01,2026-01-04,0,,,4.0,False,False,False,False,False
+100313,10236,20038,2026-01-01,2,21.99,0.0,7.27,Delivered,Credit Card,7,Website,US-Central,Standard,7,2026-01-02,2026-01-08,0,,,4.0,False,False,False,False,False
+100314,10236,20011,2026-01-02,2,7.99,0.0,8.05,Delivered,Credit Card,4,Mobile App,US-West,Standard,7,2026-01-03,2026-01-06,0,,,5.0,False,False,False,False,False
+100315,10014,20048,2026-01-02,1,52.52,0.15,8.3,Returned,Credit Card,6,Website,EU-West,Standard,7,2026-01-04,2026-01-08,1,2026-01-21,Defective,1.0,False,False,False,False,False
+100316,10103,20036,2026-01-03,1,236.99,0.4,6.28,Returned,PayPal,10,Mobile App,EU-West,Standard,7,2026-01-05,2026-01-13,1,2026-01-18,Wrong Size/Fit,3.0,True,False,False,False,False
+100317,10032,20042,2026-01-08,2,64.99,0.1,14.31,Delivered,Credit Card,2,Website,US-Central,Express,3,2026-01-09,2026-01-10,0,,,,False,False,False,False,False
+100318,10090,20017,2026-01-08,1,70.99,0.05,13.21,Delivered,Bank Transfer,5,Website,US-East,Express,3,2026-01-11,2026-01-13,0,,,3.0,True,False,False,False,False
+100319,10098,20023,2026-01-09,1,14.99,0.0,8.04,Delivered,Debit Card,6,Marketplace,US-East,Standard,7,2026-01-09,2026-01-15,0,,,,False,False,False,False,False
+100320,10042,20037,2026-01-12,1,37.99,0.0,13.25,Delivered,PayPal,3,Mobile App,US-East,Express,3,2026-01-13,2026-01-15,0,,,4.0,False,False,False,False,False
+100321,10184,20042,2026-01-12,1,63.04,0.05,9.14,Delivered,PayPal,10,Website,US-West,Standard,7,2026-01-16,2026-01-22,0,,,3.0,True,False,False,False,False
+100322,10200,20017,2026-01-14,3,70.99,0.2,0.0,Delivered,PayPal,14,Marketplace,US-East,Standard,7,2026-01-15,2026-01-28,0,,,4.0,True,False,False,False,False
+100323,10099,20034,2026-01-17,1,80.5,0.2,8.55,Delivered,Credit Card,4,Mobile App,US-East,Standard,7,2026-01-18,2026-01-21,0,,,4.0,False,False,False,False,False
+100324,10168,20005,2026-01-21,1,63.99,0.15,9.16,Delivered,PayPal,4,Website,US-Central,Standard,7,2026-01-23,2026-01-25,0,,,5.0,False,False,False,False,False
+100325,10079,20017,2026-01-25,1,70.99,0.0,8.12,Delivered,Bank Transfer,36,Mobile App,US-East,Standard,7,2026-01-28,2026-03-02,0,,,4.0,True,False,True,False,False
+100326,10162,20011,2026-01-26,1,7.99,0.2,7.46,Returned,Debit Card,5,Website,EU-West,Standard,7,2026-01-28,2026-01-31,1,2026-02-07,Defective,3.0,False,False,False,False,False
+100327,10273,20012,2026-01-27,1,67.99,0.0,8.01,Delivered,Credit Card,4,Website,EU-West,Standard,7,2026-01-27,2026-01-31,0,,,,False,False,False,False,False
+100328,10196,20067,2026-01-27,3,76.99,0.05,0.0,Delivered,Gift Card,4,Mobile App,ZA-Gauteng,Standard,9,2026-01-28,2026-01-31,0,,,5.0,False,False,False,False,False
+100329,10127,20087,2026-02-01,1,27.99,0.3,7.01,Returned,PayPal,4,Website,US-Central,Standard,7,2026-02-02,2026-02-05,1,2026-02-13,Changed Mind,,False,False,False,False,False
+100330,10252,20084,2026-02-03,3,12.99,0.05,6.51,Delivered,Credit Card,7,Website,US-West,Economy,10,2026-02-05,2026-02-10,0,,,4.0,False,False,False,False,False
+100331,10037,20001,2026-02-04,1,154.99,0.0,0.0,Delivered,Gift Card,3,Mobile App,US-East,Standard,7,2026-02-06,2026-02-07,0,,,4.0,False,False,False,False,False
+100332,10166,20040,2026-02-04,1,196.99,0.1,0.0,Delivered,PayPal,7,Marketplace,APAC-Sydney,Standard,9,2026-02-05,2026-02-11,0,,,,False,False,False,False,False
+100333,10291,20071,2026-02-05,2,136.99,0.0,0.0,Delivered,Gift Card,6,Website,US-East,Standard,7,2026-02-06,2026-02-11,0,,,5.0,False,False,False,False,False
+100334,10062,20068,2026-02-08,3,37.82,0.05,8.06,Delivered,Credit Card,14,Website,EU-West,Standard,7,2026-02-12,2026-02-22,0,,,,True,False,False,False,False
+100335,10175,20076,2026-02-09,1,60.99,0.25,6.1,Delivered,Credit Card,8,Website,ZA-Gauteng,Standard,9,2026-02-09,2026-02-17,0,,,,False,False,False,False,False
+100336,10242,20092,2026-02-09,59,130.99,0.0,0.0,Cancelled,Bank Transfer,,Mobile App,US-Central,Economy,10,,,0,,,,,True,False,False,False
+100337,10163,20017,2026-02-10,1,70.99,0.0,7.84,Delivered,Debit Card,8,Website,US-Central,Standard,7,2026-02-13,2026-02-18,0,,,3.0,True,False,False,False,False
+100338,10158,20006,2026-02-14,2,144.99,0.0,19.37,Returned,Debit Card,3,Website,EU-West,Express,3,2026-02-16,2026-02-17,1,2026-03-03,Not Recorded,,False,False,False,False,False
+100339,10103,20017,2026-02-15,1,70.99,0.0,,Delivered,Credit Card,6,Mobile App,EU-West,Standard,7,2026-02-15,2026-02-21,0,,,,False,False,False,False,False
+100340,10009,20061,2026-02-15,3,54.99,0.1,6.75,Delivered,Credit Card,3,Website,US-Central,Standard,7,2026-02-16,2026-02-18,0,,,,False,False,False,False,False
+100341,10216,20077,2026-02-18,3,28.12,0.2,17.79,Delivered,Credit Card,1,Website,US-Central,Express,3,2026-02-18,2026-02-19,0,,,4.0,False,False,False,False,False
+100342,10112,20052,2026-02-20,1,55.99,0.0,7.7,Delivered,PayPal,5,Mobile App,US-East,Standard,7,2026-02-21,2026-02-25,0,,,5.0,False,False,False,False,False
+100343,10047,20064,2026-02-22,1,149.99,0.05,6.43,Delivered,Credit Card,14,Mobile App,US-West,Standard,7,2026-02-23,2026-03-08,0,,,2.0,True,False,False,False,False
+100344,10281,20012,2026-02-23,1,65.95,0.0,7.63,Delivered,Debit Card,5,Website,EU-West,Standard,7,2026-02-23,2026-02-28,0,,,,False,False,False,False,False
+100345,10102,20038,2026-02-25,1,21.99,0.2,4.3,Delivered,PayPal,7,Website,EU-West,Economy,10,2026-02-27,2026-03-04,0,,,,False,False,False,False,False
+100346,10035,20060,2026-02-25,1,54.99,0.0,3.86,Delivered,Buy Now Pay Later,9,Mobile App,EU-West,Economy,10,2026-02-25,2026-03-06,0,,,,False,False,False,False,False
+100347,10151,20100,2026-03-01,1,52.99,0.05,7.33,Delivered,Debit Card,6,Mobile App,US-East,Standard,7,2026-03-03,2026-03-07,0,,,,False,False,False,False,False
+100348,10144,20001,2026-03-01,4,154.99,0.2,0.0,Delivered,Credit Card,5,Mobile App,EU-West,Standard,7,2026-03-02,2026-03-06,0,,,4.0,False,False,False,False,False
+100349,10187,20054,2026-03-02,2,18.42,0.05,14.96,Returned,Debit Card,10,Website,US-West,Express,3,2026-03-06,2026-03-12,1,2026-03-19,Arrived Too Late,1.0,True,False,False,False,False
+100350,10265,20068,2026-03-08,1,38.99,0.0,12.53,Returned,Credit Card,2,Website,US-East,Express,3,2026-03-09,2026-03-10,1,2026-04-03,Defective,,False,False,False,False,False
+100351,10194,20052,2026-03-10,1,57.67,0.0,9.29,Returned,Credit Card,4,Mobile App,US-West,Standard,7,2026-03-12,2026-03-14,1,2026-04-09,Not as Described,,False,False,False,False,False
+100352,10231,20042,2026-03-12,5,64.99,0.0,0.0,Returned,PayPal,10,Website,US-Central,Standard,7,2026-03-16,2026-03-22,1,2026-04-10,Wrong Size/Fit,2.0,True,False,False,False,False
+100353,10189,20010,2026-03-13,1,121.24,0.1,9.08,Delivered,Buy Now Pay Later,5,Website,ZA-Gauteng,Standard,9,2026-03-13,2026-03-18,0,,,5.0,False,False,False,False,False
+100354,10210,20036,2026-03-19,1,236.99,0.0,0.0,Delivered,Buy Now Pay Later,5,Marketplace,US-Central,Economy,10,2026-03-21,2026-03-24,0,,,4.0,False,False,False,False,False
+100355,10054,20011,2026-03-22,2,7.99,0.25,6.11,Delivered,Credit Card,7,Website,US-East,Standard,7,2026-03-24,2026-03-29,0,,,5.0,False,False,False,False,False
+100356,10002,20027,2026-03-25,1,25.99,0.0,9.49,Returned,Debit Card,6,Website,APAC-Sydney,Standard,9,2026-03-25,2026-03-31,1,2026-04-11,Changed Mind,3.0,False,False,False,False,False
+100357,10135,20046,2026-03-26,1,58.19,0.2,14.11,Delivered,PayPal,2,Website,US-East,Express,3,2026-03-26,2026-03-28,0,,,,False,False,False,False,False
+100358,10033,20017,2026-03-31,1,70.99,0.4,8.64,Delivered,Credit Card,6,Website,EU-West,Standard,7,2026-04-02,2026-04-06,0,,,5.0,False,False,False,False,False
+100359,10159,20014,2026-04-01,3,172.99,0.15,19.2,Returned,Credit Card,2,Mobile App,EU-West,Express,3,2026-04-01,2026-04-03,1,2026-04-24,Not as Described,3.0,False,False,False,False,False
+100360,10056,20094,2026-04-04,2,14.99,0.0,6.22,Delivered,Gift Card,5,Marketplace,APAC-Sydney,Standard,9,2026-04-05,2026-04-09,0,,,,False,False,False,False,False
+100361,10239,20025,2026-04-06,1,35.99,0.2,11.62,Delivered,Debit Card,2,Marketplace,US-Central,Express,3,2026-04-07,2026-04-08,0,,,5.0,False,False,False,False,False
+100362,10185,20040,2026-04-09,1,196.99,0.0,0.0,Delivered,PayPal,7,Website,ZA-Gauteng,Economy,12,2026-04-10,2026-04-16,0,,,5.0,False,False,False,False,False
+100363,10224,20014,2026-04-09,1,172.99,0.0,11.94,Delivered,Credit Card,2,Mobile App,EU-West,Express,3,2026-04-09,2026-04-11,0,,,5.0,False,False,False,False,False
+100364,10115,20016,2026-04-10,2,46.99,0.15,8.55,Delivered,Gift Card,6,Website,APAC-Sydney,Standard,9,2026-04-11,2026-04-16,0,,,4.0,False,False,False,False,False
+100365,10009,20052,2026-04-10,1,55.99,0.0,9.25,Delivered,Debit Card,7,Website,US-Central,Standard,7,2026-04-12,2026-04-17,0,,,5.0,False,False,False,False,False
+100366,10007,20012,2026-04-14,1,65.95,0.3,4.68,Delivered,Buy Now Pay Later,11,Website,ZA-Gauteng,Economy,12,2026-04-16,2026-04-25,0,,,5.0,False,False,False,False,False
+100367,10244,20059,2026-04-15,2,180.99,0.05,,Delivered,Debit Card,3,Website,US-West,Standard,7,2026-04-15,2026-04-18,0,,,,False,False,False,False,False
+100368,10300,20099,2026-04-16,1,57.99,0.1,12.94,Delivered,Debit Card,2,Mobile App,US-West,Express,3,2026-04-17,2026-04-18,0,,,5.0,False,False,False,False,False
+100369,10243,20007,2026-04-17,2,55.99,0.0,8.6,Delivered,Unknown,6,Mobile App,ZA-Gauteng,Standard,9,2026-04-19,2026-04-23,0,,,4.0,False,False,False,False,False
+100370,10099,20068,2026-04-20,1,38.99,0.0,7.31,Delivered,Unknown,6,Marketplace,US-East,Standard,7,2026-04-20,2026-04-26,0,,,5.0,False,False,False,False,False
+100371,10269,20023,2026-04-22,1,14.54,0.0,7.94,Returned,Credit Card,4,Mobile App,US-West,Standard,7,2026-04-23,2026-04-26,1,2026-05-09,Changed Mind,3.0,False,False,False,False,False
+100372,10069,20029,2026-04-23,1,80.99,0.0,15.3,Delivered,Credit Card,2,Website,EU-West,Express,3,2026-04-24,2026-04-25,0,,,5.0,False,False,False,False,False
+100373,10188,20008,2026-04-26,1,32.0,0.15,17.01,Delivered,Credit Card,2,Mobile App,EU-West,Express,3,2026-04-27,2026-04-28,0,,,4.0,False,False,False,False,False
+100374,10162,20038,2026-04-28,3,21.33,0.0,13.41,Delivered,Credit Card,2,Website,EU-West,Express,3,2026-04-29,2026-04-30,0,,,,False,False,False,False,False
+100375,10172,20006,2026-05-02,1,149.34,0.0,8.44,Returned,Credit Card,9,Marketplace,US-Central,Standard,7,2026-05-05,2026-05-11,1,2026-05-19,Changed Mind,,True,False,False,False,False
+100376,10203,20002,2026-05-04,2,253.99,0.0,0.0,Delivered,Debit Card,8,Website,APAC-Sydney,Standard,9,2026-05-06,2026-05-12,0,,,4.0,False,False,False,False,False
+100377,10060,20098,2026-05-04,3,33.99,0.0,14.27,Delivered,Credit Card,3,Marketplace,APAC-Sydney,Express,5,2026-05-05,2026-05-07,0,,,4.0,False,False,False,False,False
+100378,10031,20043,2026-05-07,2,46.99,0.2,7.61,Delivered,PayPal,5,Mobile App,US-West,Standard,7,2026-05-07,2026-05-12,0,,,4.0,False,False,False,False,False
+100379,10064,20001,2026-05-08,1,154.99,0.0,0.0,Delivered,Debit Card,6,Website,US-Central,Standard,7,2026-05-08,2026-05-14,0,,,5.0,False,False,False,False,False
+100380,10254,20068,2026-05-09,2,38.99,0.15,5.68,Delivered,Credit Card,5,Mobile App,US-Central,Economy,10,2026-05-11,2026-05-14,0,,,,False,False,False,False,False
+100381,10076,20006,2026-05-16,1,144.99,0.1,4.99,Delivered,Credit Card,7,Website,US-East,Economy,10,2026-05-16,2026-05-23,0,,,4.0,False,False,False,False,False
+100382,10012,20019,2026-05-17,5,19.99,0.15,13.96,Delivered,PayPal,3,Mobile App,US-West,Express,3,2026-05-19,2026-05-20,0,,,5.0,False,False,False,False,False
+100383,10010,20074,2026-05-18,1,11.99,0.1,5.87,Delivered,Debit Card,8,Website,ZA-Gauteng,Standard,9,2026-05-18,2026-05-26,0,,,5.0,False,False,False,False,False
+100384,10098,20029,2026-05-20,1,80.99,0.05,8.88,Delivered,Debit Card,6,Website,US-East,Standard,7,2026-05-22,2026-05-26,0,,,4.0,False,False,False,False,False
+100385,10279,20036,2026-05-23,1,236.99,0.0,12.67,Returned,Debit Card,9,Mobile App,US-East,Express,3,2026-05-27,2026-06-01,1,2026-06-16,Arrived Too Late,1.0,True,False,False,False,False
+100386,10045,20023,2026-05-29,1,14.99,0.0,6.62,Delivered,Credit Card,12,Mobile App,US-Central,Standard,7,2026-05-30,2026-06-10,0,,,3.0,True,False,False,False,False
+100387,10218,20098,2026-05-30,1,35.01,0.15,5.3,Delivered,Credit Card,11,Website,EU-West,Economy,10,2026-06-03,2026-06-10,0,,,,True,False,False,False,False
+100388,10172,20020,2026-05-30,1,29.99,0.0,12.47,Delivered,Credit Card,2,Website,US-East,Express,3,2026-05-31,2026-06-01,0,,,3.0,False,False,False,False,False
+100389,10016,20074,2026-05-31,2,11.99,0.1,6.27,Returned,PayPal,6,Marketplace,US-Central,Economy,10,2026-06-02,2026-06-06,1,2026-06-11,Defective,2.0,False,False,False,False,False
+100390,10294,20038,2026-06-02,1,21.33,0.1,6.15,Delivered,Debit Card,4,Marketplace,EU-West,Standard,7,2026-06-02,2026-06-06,0,,,5.0,False,False,False,False,False
+100391,10291,20043,2026-06-05,3,45.58,0.4,8.94,Returned,Credit Card,6,Mobile App,US-East,Standard,7,2026-06-05,2026-06-11,1,2026-06-26,Wrong Size/Fit,2.0,False,False,False,False,False
+100392,10221,20089,2026-06-06,1,246.99,0.2,0.0,Delivered,Credit Card,3,Mobile App,US-Central,Standard,7,2026-06-07,2026-06-09,0,,,4.0,False,False,False,False,False
+100393,10021,20017,2026-06-10,1,70.99,0.1,8.03,Delivered,Credit Card,5,Website,APAC-Sydney,Standard,9,2026-06-12,2026-06-15,0,,,3.0,False,False,False,False,False
+100394,10157,20012,2026-06-10,2,67.99,0.05,7.12,Delivered,Buy Now Pay Later,8,Mobile App,APAC-Sydney,Standard,9,2026-06-11,2026-06-18,0,,,,False,False,False,False,False
+100395,10003,20058,2026-06-12,1,24.99,0.2,13.75,Delivered,Credit Card,2,Marketplace,US-West,Express,3,2026-06-13,2026-06-14,0,,,4.0,False,False,False,False,False
+100396,10018,20030,2026-06-13,1,47.99,0.0,15.89,Returned,Unknown,2,Website,EU-West,Express,3,2026-06-13,2026-06-15,1,2026-07-07,Not as Described,4.0,False,False,False,False,False
+100397,10085,20085,2026-06-13,1,36.99,0.1,8.87,Delivered,Gift Card,6,Marketplace,US-Central,Standard,7,2026-06-14,2026-06-19,0,,,4.0,False,False,False,False,False
+100398,10063,20026,2026-06-15,1,81.36,0.2,5.87,Returned,Gift Card,13,Mobile App,ZA-Gauteng,Economy,12,2026-06-19,2026-06-28,1,2026-07-22,Defective,2.0,True,False,False,False,False
+100399,10116,20027,2026-06-16,3,26.77,0.1,6.93,Returned,Debit Card,3,Website,US-East,Standard,7,2026-06-16,2026-06-19,1,2026-07-01,Not Recorded,,False,False,False,False,False
+100400,10238,20052,2026-06-16,4,54.31,0.1,0.0,Delivered,PayPal,3,Mobile App,EU-West,Standard,7,2026-06-17,2026-06-19,0,,,5.0,False,False,False,False,False
+100401,10170,20017,2026-06-16,2,70.99,0.2,4.87,Delivered,Credit Card,8,Website,EU-West,Economy,10,2026-06-16,2026-06-24,0,,,,False,False,False,False,False
+100402,10262,20082,2026-06-19,2,32.99,0.1,19.96,Delivered,Debit Card,3,Website,APAC-Sydney,Express,5,2026-06-20,2026-06-22,0,,,4.0,False,False,False,False,False
+100403,10004,20092,2026-06-19,1,134.92,0.15,7.8,Delivered,Credit Card,5,Website,US-Central,Standard,7,2026-06-20,2026-06-24,0,,,4.0,False,False,False,False,False
+100404,10238,20034,2026-06-22,3,82.99,0.0,0.0,Returned,Debit Card,6,Marketplace,EU-West,Standard,7,2026-06-23,2026-06-28,1,2026-07-13,Not as Described,3.0,False,False,False,False,False
+100405,10258,20020,2026-06-22,1,29.99,0.0,5.4,Delivered,Buy Now Pay Later,8,Mobile App,US-East,Economy,10,2026-06-24,2026-06-30,0,,,4.0,False,False,False,False,False
+100406,10114,20065,2026-06-23,4,109.99,0.1,0.0,Delivered,PayPal,6,Website,US-West,Standard,7,2026-06-23,2026-06-29,0,,,5.0,False,False,False,False,False
+100407,10102,20036,2026-06-24,1,244.1,0.15,0.0,Delivered,Credit Card,4,Marketplace,EU-West,Standard,7,2026-06-24,2026-06-28,0,,,4.0,False,False,False,False,False
+100408,10265,20038,2026-06-24,1,21.99,0.05,6.55,Returned,Bank Transfer,14,Marketplace,US-Central,Standard,7,2026-06-27,2026-07-08,1,2026-07-15,Wrong Size/Fit,,True,False,False,False,False
+100409,10190,20049,2026-06-30,1,38.99,0.1,6.27,Delivered,Debit Card,6,Website,US-Central,Standard,7,2026-07-01,2026-07-06,0,,,5.0,False,False,False,False,False
+100410,10285,20042,2026-06-30,20,66.94,0.0,0.0,Delivered,Debit Card,3,Marketplace,US-East,Standard,7,2026-07-01,2026-07-03,0,,,4.0,False,True,False,False,False
+100411,10183,20084,2026-07-01,1,12.99,0.0,18.66,Delivered,Debit Card,9,Mobile App,US-Central,Express,3,2026-07-05,2026-07-10,0,,,3.0,True,False,False,False,False
+100412,10012,20006,2026-07-01,1,144.99,0.25,6.9,Delivered,Credit Card,6,Mobile App,US-East,Standard,7,2026-07-03,2026-07-07,0,,,5.0,False,False,False,False,False
+100413,10188,20056,2026-07-04,1,163.99,0.1,5.28,Cancelled,Debit Card,,Website,EU-West,Economy,10,,,0,,,,,False,False,False,False
+100414,10124,20070,2026-07-04,2,28.12,0.2,16.65,Delivered,Credit Card,3,Mobile App,ZA-Gauteng,Express,5,2026-07-04,2026-07-07,0,,,3.0,False,False,False,False,False
+100415,10029,20068,2026-07-07,1,38.99,0.0,6.41,Delivered,Buy Now Pay Later,5,Website,US-Central,Standard,7,2026-07-09,2026-07-12,0,,,5.0,False,False,False,False,False
+100416,10262,20032,2026-07-08,1,140.99,0.05,5.69,Delivered,Credit Card,9,Website,APAC-Sydney,Economy,12,2026-07-10,2026-07-17,0,,,,False,False,False,False,False
+100417,10146,20017,2026-07-08,1,70.99,0.0,8.22,Delivered,PayPal,4,Marketplace,US-West,Standard,7,2026-07-08,2026-07-12,0,,,5.0,False,False,False,False,False
+100418,10299,20021,2026-07-14,1,54.58,0.0,,Returned,Buy Now Pay Later,54,Mobile App,ZA-Gauteng,Express,5,2026-07-17,2026-09-06,1,2026-09-25,Arrived Too Late,1.0,True,False,True,False,False
+100419,10244,20027,2026-07-14,1,25.99,0.05,7.16,Returned,Gift Card,13,Website,US-Central,Standard,7,2026-07-18,2026-07-27,1,2026-08-14,Changed Mind,2.0,True,False,False,False,False
+100420,10070,20045,2026-07-18,1,47.52,0.1,19.19,Returned,Debit Card,2,Mobile App,US-Central,Express,3,2026-07-18,2026-07-20,1,2026-07-26,Wrong Size/Fit,3.0,False,False,False,False,False
+100421,10078,20026,2026-07-19,1,78.99,0.0,4.32,Delivered,Credit Card,6,Website,US-Central,Economy,10,2026-07-19,2026-07-25,0,,,5.0,False,False,False,False,False
+100422,10073,20006,2026-07-19,1,144.99,0.3,4.17,Delivered,Credit Card,8,Marketplace,EU-West,Economy,10,2026-07-19,2026-07-27,0,,,5.0,False,False,False,False,False
+100423,10174,20074,2026-07-21,1,11.63,0.0,6.65,Delivered,Unknown,4,Mobile App,US-Central,Standard,7,2026-07-23,2026-07-25,0,,,,False,False,False,False,False
+100424,10058,20038,2026-07-22,1,21.99,0.25,7.97,Delivered,Buy Now Pay Later,4,Website,US-Central,Standard,7,2026-07-24,2026-07-26,0,,,3.0,False,False,False,False,False
+100425,10263,20016,2026-07-26,3,46.99,0.1,7.82,Delivered,Gift Card,8,Website,APAC-Sydney,Standard,9,2026-07-28,2026-08-03,0,,,,False,False,False,False,False
+100426,10196,20054,2026-07-27,37,18.99,0.0,0.0,Delivered,PayPal,7,Website,ZA-Gauteng,Standard,9,2026-07-29,2026-08-03,0,,,5.0,False,True,False,False,False
+100427,10156,20011,2026-07-28,2,7.99,0.15,9.66,Delivered,PayPal,3,Marketplace,US-West,Standard,7,2026-07-30,2026-07-31,0,,,4.0,False,False,False,False,False
+100428,10249,20036,2026-07-29,4,236.99,0.0,0.0,Delivered,PayPal,4,Website,US-Central,Standard,7,2026-07-29,2026-08-02,0,,,5.0,False,False,False,False,False
+100429,10214,20093,2026-07-30,1,222.99,0.0,0.0,Delivered,Debit Card,6,Website,US-West,Economy,10,2026-08-01,2026-08-05,0,,,,False,False,False,False,False
+100430,10163,20081,2026-07-31,1,44.99,0.0,8.5,Delivered,Gift Card,4,Website,US-West,Standard,7,2026-07-31,2026-08-04,0,,,4.0,False,False,False,False,False
+100431,10235,20095,2026-08-01,1,56.99,0.1,17.52,Delivered,Credit Card,4,Website,US-Central,Express,3,2026-08-02,2026-08-05,0,,,3.0,True,False,False,False,False
+100432,10236,20017,2026-08-04,1,70.99,0.0,19.12,Delivered,Credit Card,2,Website,US-West,Express,3,2026-08-04,2026-08-06,0,,,5.0,False,False,False,False,False
+100433,10004,20029,2026-08-04,1,78.56,0.05,4.91,Delivered,Credit Card,13,Marketplace,US-Central,Economy,10,2026-08-07,2026-08-17,0,,,3.0,True,False,False,False,False
+100434,10032,20077,2026-08-05,3,28.99,0.0,8.9,Delivered,Credit Card,5,Mobile App,US-West,Standard,7,2026-08-06,2026-08-10,0,,,5.0,False,False,False,False,False
+100435,10217,20043,2026-08-06,1,46.99,0.2,7.81,Returned,PayPal,15,Website,ZA-Gauteng,Standard,9,2026-08-10,2026-08-21,1,2026-08-23,Wrong Size/Fit,2.0,True,False,False,False,False
+100436,10198,20036,2026-08-08,2,236.99,0.05,0.0,Delivered,Buy Now Pay Later,12,Mobile App,EU-West,Standard,7,2026-08-09,2026-08-20,0,,,,True,False,False,False,False
+100437,10293,20048,2026-08-09,1,50.99,0.05,12.95,Delivered,Credit Card,2,Marketplace,US-Central,Express,3,2026-08-10,2026-08-11,0,,,,False,False,False,False,False
+100438,10145,20027,2026-08-09,1,26.77,0.1,7.25,Delivered,Debit Card,4,Website,US-East,Standard,7,2026-08-09,2026-08-13,0,,,4.0,False,False,False,False,False
+100439,10210,20026,2026-08-13,1,78.99,0.1,15.15,Delivered,Debit Card,3,Mobile App,US-Central,Express,3,2026-08-15,2026-08-16,0,,,5.0,False,False,False,False,False
+100440,10218,20018,2026-08-13,1,143.99,0.0,4.96,Delivered,PayPal,7,Website,EU-West,Economy,10,2026-08-15,2026-08-20,0,,,5.0,False,False,False,False,False
+100441,10256,20038,2026-08-13,1,21.99,0.1,9.43,Cancelled,PayPal,,Mobile App,EU-West,Standard,7,,,0,,,,,False,False,False,False
+100442,10088,20035,2026-08-15,1,50.43,0.1,5.71,Delivered,PayPal,5,Mobile App,US-Central,Economy,10,2026-08-17,2026-08-20,0,,,5.0,False,False,False,False,False
+100443,10257,20037,2026-08-21,1,37.99,0.1,8.94,Delivered,Credit Card,6,Website,US-Central,Standard,7,2026-08-23,2026-08-27,0,,,5.0,False,False,False,False,False
+100444,10003,20048,2026-08-21,1,50.99,0.2,4.16,Returned,Bank Transfer,7,Mobile App,US-East,Economy,10,2026-08-21,2026-08-28,1,2026-09-16,Wrong Size/Fit,,False,False,False,False,False
+100445,10222,20018,2026-08-29,1,139.67,0.0,15.13,Delivered,PayPal,2,Marketplace,US-East,Express,3,2026-08-30,2026-08-31,0,,,4.0,False,False,False,False,False
+100446,10040,20036,2026-08-29,1,236.99,0.15,0.0,Delivered,Credit Card,6,Website,APAC-Sydney,Standard,9,2026-08-29,2026-09-04,0,,,4.0,False,False,False,False,False
+100447,10182,20012,2026-08-29,2,67.99,0.0,4.47,Delivered,Credit Card,14,Marketplace,ZA-Gauteng,Economy,12,2026-09-01,2026-09-12,0,,,3.0,True,False,False,False,False
+100448,10246,20052,2026-09-03,3,55.99,0.1,0.0,Delivered,Buy Now Pay Later,9,Mobile App,ZA-Gauteng,Economy,12,2026-09-03,2026-09-12,0,,,5.0,False,False,False,False,False
+100449,10066,20002,2026-09-06,1,253.99,0.0,0.0,Delivered,PayPal,4,Website,US-Central,Standard,7,2026-09-06,2026-09-10,0,,,4.0,False,False,False,False,False
+100450,10061,20038,2026-09-06,1,21.99,0.0,11.76,Delivered,Credit Card,2,Marketplace,US-West,Express,3,2026-09-06,2026-09-08,0,,,4.0,False,False,False,False,False
+100451,10010,20048,2026-09-06,1,52.52,0.2,6.41,Delivered,Gift Card,8,Website,ZA-Gauteng,Standard,9,2026-09-07,2026-09-14,0,,,4.0,False,False,False,False,False
+100452,10031,20003,2026-09-08,3,51.99,0.1,6.42,Delivered,Credit Card,6,Mobile App,US-West,Standard,7,2026-09-09,2026-09-14,0,,,5.0,False,False,False,False,False
+100453,10127,20007,2026-09-09,1,55.99,0.1,8.95,Delivered,Credit Card,4,Mobile App,US-East,Standard,7,2026-09-11,2026-09-13,0,,,,False,False,False,False,False
+100454,10191,20080,2026-09-12,1,42.99,0.3,7.75,Delivered,Credit Card,6,Mobile App,US-West,Standard,7,2026-09-14,2026-09-18,0,,,4.0,False,False,False,False,False
+100455,10259,20029,2026-09-12,1,80.99,0.3,8.52,Returned,Credit Card,6,Mobile App,US-East,Standard,7,2026-09-13,2026-09-18,1,2026-10-09,Not as Described,,False,False,False,False,False
+100456,10150,20047,2026-09-13,1,86.99,0.25,6.04,Delivered,Credit Card,5,Website,APAC-Sydney,Standard,9,2026-09-13,2026-09-18,0,,,4.0,False,False,False,False,False
+100457,10241,20001,2026-09-15,1,159.64,0.0,0.0,Delivered,Debit Card,6,Mobile App,APAC-Sydney,Standard,9,2026-09-17,2026-09-21,0,,,3.0,False,False,False,False,False
+100458,10020,20030,2026-09-17,2,47.99,0.1,17.69,Delivered,PayPal,3,Website,EU-West,Express,3,2026-09-19,2026-09-20,0,,,4.0,False,False,False,False,False
+100459,10129,20052,2026-09-19,3,55.99,0.0,0.0,Delivered,Credit Card,6,Marketplace,US-Central,Economy,10,2026-09-19,2026-09-25,0,,,4.0,False,False,False,False,False
+100460,10281,20020,2026-09-20,1,29.99,0.1,14.96,Delivered,Gift Card,3,Mobile App,EU-West,Express,3,2026-09-22,2026-09-23,0,,,4.0,False,False,False,False,False
+100461,10101,20055,2026-09-20,1,88.99,0.0,5.61,Delivered,Buy Now Pay Later,4,Website,US-West,Standard,7,2026-09-20,2026-09-24,0,,,4.0,False,False,False,False,False
+100462,10062,20024,2026-09-21,1,119.99,0.0,18.92,Delivered,Debit Card,8,Website,EU-West,Express,3,2026-09-25,2026-09-29,0,,,3.0,True,False,False,False,False
+100463,10017,20004,2026-09-23,2,83.99,0.1,0.0,Delivered,Credit Card,10,Marketplace,US-East,Standard,7,2026-09-24,2026-10-03,0,,,3.0,True,False,False,False,False
+100464,10033,20092,2026-09-23,2,130.99,0.0,0.0,Delivered,PayPal,4,Mobile App,EU-West,Standard,7,2026-09-23,2026-09-27,0,,,,False,False,False,False,False
+100465,10232,20019,2026-09-26,1,19.99,0.0,9.25,Delivered,Debit Card,4,Website,US-West,Standard,7,2026-09-28,2026-09-30,0,,,,False,False,False,False,False
+100466,10014,20019,2026-09-27,2,19.99,0.0,9.37,Delivered,Debit Card,6,Mobile App,EU-West,Standard,7,2026-09-29,2026-10-03,0,,,3.0,False,False,False,False,False
+100467,10018,20005,2026-09-27,1,63.99,0.1,7.69,Delivered,Credit Card,4,Website,EU-West,Standard,7,2026-09-28,2026-10-01,0,,,5.0,False,False,False,False,False
+100468,10030,20059,2026-09-28,5,180.99,0.0,0.0,Delivered,Credit Card,4,Website,US-Central,Standard,7,2026-09-29,2026-10-02,0,,,4.0,False,False,False,False,False
+100469,10097,20087,2026-10-02,2,28.83,0.25,7.91,Delivered,Debit Card,4,Website,US-East,Standard,7,2026-10-03,2026-10-06,0,,,,False,False,False,False,False
+100470,10219,20002,2026-10-03,1,261.61,0.4,0.0,Delivered,PayPal,5,Mobile App,US-West,Standard,7,2026-10-05,2026-10-08,0,,,4.0,False,False,False,False,False
+100471,10087,20048,2026-10-04,3,50.99,0.0,0.0,Returned,PayPal,5,Mobile App,US-East,Economy,10,2026-10-05,2026-10-09,1,2026-10-19,Defective,,False,False,False,False,False
+100472,10043,20060,2026-10-04,2,54.99,0.1,6.96,Delivered,Credit Card,8,Mobile App,ZA-Gauteng,Standard,9,2026-10-04,2026-10-12,0,,,,False,False,False,False,False
+100473,10009,20021,2026-10-10,23,52.99,0.2,,Delivered,Debit Card,3,Website,US-East,Standard,7,2026-10-11,2026-10-13,0,,,5.0,False,True,False,False,False
+100474,10208,20001,2026-10-11,1,154.99,0.0,0.0,Delivered,Debit Card,4,Website,US-East,Standard,7,2026-10-12,2026-10-15,0,,,4.0,False,False,False,False,False
+100475,10255,20002,2026-10-12,1,253.99,0.6,0.0,Delivered,PayPal,4,Website,US-West,Standard,7,2026-10-13,2026-10-16,0,,,4.0,False,False,False,True,False
+100476,10277,20017,2026-10-14,1,70.99,0.0,7.52,Delivered,PayPal,3,Mobile App,US-Central,Standard,7,2026-10-14,2026-10-17,0,,,,False,False,False,False,False
+100477,10030,20016,2026-10-18,1,48.4,0.25,7.67,Delivered,Credit Card,4,Website,US-East,Standard,7,2026-10-18,2026-10-22,0,,,5.0,False,False,False,False,False
+100478,10001,20017,2026-10-19,2,70.99,0.0,6.03,Delivered,PayPal,6,Website,US-East,Standard,7,2026-10-20,2026-10-25,0,,,,False,False,False,False,False
+100479,10117,20099,2026-10-23,2,57.99,0.1,18.07,Delivered,Debit Card,3,Mobile App,US-Central,Express,3,2026-10-24,2026-10-26,0,,,5.0,False,False,False,False,False
+100480,10173,20034,2026-10-23,2,82.99,0.0,0.0,Returned,Credit Card,4,Mobile App,US-Central,Standard,7,2026-10-23,2026-10-27,1,2026-10-30,Wrong Size/Fit,,False,False,False,False,False
+100481,10121,20020,2026-10-24,1,29.99,0.0,205.13,Delivered,Debit Card,6,Website,ZA-Gauteng,Standard,9,2026-10-26,2026-10-30,0,,,5.0,False,False,False,False,True
+100482,10139,20075,2026-10-25,1,117.99,0.3,18.3,Delivered,Buy Now Pay Later,2,Website,US-East,Express,3,2026-10-26,2026-10-27,0,,,5.0,False,False,False,False,False
+100483,10180,20095,2026-10-25,1,56.99,0.3,17.14,Delivered,Credit Card,2,Mobile App,US-Central,Express,3,2026-10-26,2026-10-27,0,,,4.0,False,False,False,False,False
+100484,10043,20036,2026-10-27,3,236.99,0.2,16.41,Delivered,Debit Card,4,Website,ZA-Gauteng,Express,5,2026-10-28,2026-10-31,0,,,5.0,False,False,False,False,False
+100485,10142,20034,2026-10-29,1,82.99,0.0,5.69,Shipped,PayPal,,Marketplace,APAC-Sydney,Standard,9,2026-10-30,,0,,,,,False,False,False,False
+100486,10218,20047,2026-10-30,3,86.99,0.4,0.0,Processing,Buy Now Pay Later,,Mobile App,EU-West,Economy,10,,,0,,,,,False,False,False,False
+100487,10069,20047,2026-10-30,2,86.99,0.2,9.43,Processing,Buy Now Pay Later,,Mobile App,EU-West,Standard,7,,,0,,,,,False,False,False,False
+100488,10105,20067,2026-10-31,4,79.3,0.0,0.0,Processing,Credit Card,,Website,ZA-Gauteng,Standard,9,,,0,,,,,False,False,False,False

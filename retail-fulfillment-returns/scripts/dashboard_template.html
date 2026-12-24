@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Fulfillment and Returns Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#F3F1EC;--surface:#FCFBF8;--ink:#17212B;--muted:#68717A;
+  --border:#DDD9CF;--cobalt:#3156D3;--coral:#D86650;--teal:#168C83;--amber:#C58A29;
+  --soft-blue:#EDF1FF;--soft-coral:#FFF0EC;--soft-teal:#EAF7F5;--shadow:0 1px 0 rgba(23,33,43,.04);
+}
+*{box-sizing:border-box}
+html{font-family:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;background:var(--canvas);color:var(--ink)}
+button,select{font:inherit}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid rgba(49,86,211,.28);outline-offset:2px}
+.shell{max-width:1180px;margin:0 auto;padding:22px 24px 40px}
+.topbar{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:17px 0 18px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:10px;height:42px;background:var(--cobalt);box-shadow:16px 0 0 var(--coral)}
+.eyebrow,.mono{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace}
+.eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{margin:2px 0 0;font-size:25px;line-height:1.05;letter-spacing:-.035em}
+.scope-panel{display:grid;grid-template-columns:auto auto;gap:5px 18px;min-width:240px;border-left:1px solid var(--border);padding-left:18px;font-size:12px}
+.scope-panel strong{font-family:"IBM Plex Mono",monospace;font-size:11px;text-align:right}
+.scope-panel .badge{grid-column:1/-1;justify-self:start;padding:3px 7px;border:1px solid var(--teal);color:#09675f;background:var(--soft-teal);font-family:"IBM Plex Mono",monospace;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.brief{display:flex;justify-content:space-between;gap:20px;padding:13px 0 15px;border-bottom:1px solid var(--border)}
+.brief p{margin:0;color:var(--muted);font-size:12px}
+.brief p strong{color:var(--ink)}
+.filters{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+.filter-field{display:grid;gap:4px;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.08em;font-family:"IBM Plex Mono",monospace}
+select{min-width:145px;border:1px solid var(--border);background:var(--surface);color:var(--ink);padding:8px 30px 8px 9px;border-radius:3px;font-size:13px;text-transform:none;letter-spacing:0}
+.reset{border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);padding:8px 0 7px;cursor:pointer;font-size:12px}
+.active-summary{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);align-self:center}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border);background:var(--surface);margin:18px 0 12px;box-shadow:var(--shadow)}
+.tile{min-height:104px;padding:14px 16px;border-right:1px solid var(--border)}
+.tile:last-child{border-right:0}
+.tile-label{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+.tile-value{display:block;margin-top:10px;font-family:"IBM Plex Mono",monospace;font-size:29px;line-height:1;font-weight:600}
+.tile-note{display:block;margin-top:7px;color:var(--muted);font-size:10px}
+.tile:first-child .tile-value{color:var(--cobalt)}
+.tile:nth-child(3) .tile-value{color:var(--coral)}
+.tile:nth-child(4) .tile-value{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--border);padding:15px 16px 17px;box-shadow:var(--shadow);min-width:0}
+.span-6{grid-column:span 6}.span-4{grid-column:span 4}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
+.card-head{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.card h2{margin:0;font-size:14px;letter-spacing:-.01em}
+.card-index{color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:10px}
+.chart-row{display:grid;grid-template-columns:minmax(82px,120px) minmax(70px,1fr) 74px;gap:9px;align-items:center;margin:9px 0}
+.chart-label{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{height:12px;background:#EFEEE8;overflow:hidden}
+.bar{height:100%;background:var(--cobalt);min-width:2px}
+.chart-row:nth-child(3n) .bar{background:var(--teal)}
+.chart-row:nth-child(3n+1) .bar{background:var(--coral)}
+.chart-value{font-family:"IBM Plex Mono",monospace;font-size:10px;text-align:right}
+.chart-value small{display:block;color:var(--muted);font-size:9px}
+.empty{margin:20px 0;color:var(--muted);font-size:12px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{text-align:left;padding:8px 9px;border-bottom:1px solid var(--ink);color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:9px;text-transform:uppercase}
+td{padding:9px;border-bottom:1px solid var(--border)}
+.status{display:inline-block;padding:3px 6px;border-left:3px solid var(--amber);background:#FBF5E8;font-family:"IBM Plex Mono",monospace;font-size:9px}
+.status-restock{border-color:var(--coral);background:var(--soft-coral)}
+.status-out-of-stock{border-color:#9F2F25;background:#FDEAE7}
+.status-overstock{border-color:var(--cobalt);background:var(--soft-blue)}
+@media (prefers-reduced-motion:no-preference){
+  .bar{animation:reveal .45s cubic-bezier(.2,.7,.2,1) both}
+  .tile,.card{animation:rise .35s ease both}
+  .card:nth-child(2){animation-delay:.04s}.card:nth-child(3){animation-delay:.08s}
+  @keyframes reveal{from{transform:scaleX(0);transform-origin:left}to{transform:scaleX(1);transform-origin:left}}
+  @keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+}
+@media(max-width:850px){
+  .topbar,.brief{flex-direction:column}
+  .scope-panel{border-left:0;border-top:1px solid var(--border);padding:10px 0 0;width:100%}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .tile:nth-child(2){border-right:0}.tile:nth-child(-n+2){border-bottom:1px solid var(--border)}
+  .span-6,.span-4,.span-8{grid-column:span 12}
+}
+@media(max-width:560px){
+  .shell{padding:14px 12px 28px}
+  h1{font-size:21px}
+  .filters{width:100%}.filter-field{flex:1}.filter-field select{width:100%;min-width:0}
+  .tiles{grid-template-columns:1fr 1fr}
+  .tile{padding:12px;min-height:95px}.tile-value{font-size:24px}
+  .grid{gap:8px}.card{padding:13px 12px}
+  .chart-row{grid-template-columns:78px 1fr 66px}
+  .active-summary{width:100%}
+}
+@media print{
+  body{background:white}.shell{padding:0}.card,.tiles{break-inside:avoid}
+  .filters,.reset{display:none}
+}
+</style>
+</head>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <div><div class="eyebrow">Operations portfolio / 07</div><h1>Fulfillment &amp; Returns</h1></div>
+    </div>
+    <div class="scope-panel" aria-label="Data scope">
+      <span class="badge">Synthetic data</span>
+      <span>Coverage</span><strong>Nov 2024—Oct 2026</strong>
+      <span>Last refreshed</span><strong>24 Dec 2026</strong>
+    </div>
+  </header>
+  <section class="brief" aria-label="Dashboard controls">
+    <p><strong>Operations brief</strong><br>Lesedi Mashigo · Retail performance monitor</p>
+    <div class="filters">
+      <label class="filter-field">Category
+        <select id="category" aria-label="Filter by category"></select>
+      </label>
+      <label class="filter-field">Warehouse
+        <select id="warehouse" aria-label="Filter by warehouse"></select>
+      </label>
+      <button class="reset" id="reset" type="button">Reset filters</button>
+    </div>
+    <div class="active-summary" id="activeSummary" aria-live="polite"></div>
+  </section>
+  <section class="tiles" id="tiles" aria-label="Key metrics"></section>
+  <div class="grid">
+    <section class="card span-6"><div class="card-head"><h2>Return rate by category</h2><span class="card-index">01 / RATE</span></div><div id="byCategory"></div></section>
+    <section class="card span-6"><div class="card-head"><h2>Late rate by warehouse</h2><span class="card-index">02 / RATE</span></div><div id="byWarehouse"></div></section>
+    <section class="card span-4"><div class="card-head"><h2>Return rate: on time vs late</h2><span class="card-index">03 / SPLIT</span></div><div id="byLate"></div></section>
+    <section class="card span-4"><div class="card-head"><h2>Return reasons</h2><span class="card-index">04 / COUNT</span></div><div id="reasons"></div></section>
+    <section class="card span-4"><div class="card-head"><h2>Late rate by shipping method</h2><span class="card-index">05 / RATE</span></div><div id="byMethod"></div></section>
+    <section class="card span-8"><div class="card-head"><h2>Orders by calendar month</h2><span class="card-index">06 / VOLUME</span></div><div id="months"></div></section>
+    <section class="card span-12">
+      <div class="card-head"><h2>Inventory alerts</h2><span class="card-index">07 / CATEGORY FILTER ONLY</span></div>
+      <div class="table-wrap"><table id="stock"></table></div>
+    </section>
+  </div>
+</main>
+<script>
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const pct = x => Math.round(x * 100) + "%";
+const done = r => r.status === "Delivered" || r.status === "Returned";
+const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function bars(id, items, format) {
+  const max = Math.max(...items.map(i => i.value), 0.0001);
+  $(id).innerHTML = items.length ? items.map(i =>
+    `<div class="chart-row" title="${escapeHtml(i.name)}: ${escapeHtml(format(i.value))} (${i.n} orders)">
+      <span class="chart-label">${escapeHtml(i.name)}</span>
+      <div class="track" aria-hidden="true"><div class="bar" style="width:${100 * i.value / max}%"></div></div>
+      <span class="chart-value">${escapeHtml(format(i.value))}<small>${i.rate ? "n=" + i.n : "orders=" + i.n}</small></span>
+    </div>`
+  ).join("") : '<p class="empty">No orders for this selection.</p>';
+}
+
+function rates(rows, key, field) {
+  const groups = {};
+  rows.forEach(r => (groups[r[key]] ||= []).push(r));
+  return Object.entries(groups)
+    .map(([name,g]) => ({name,n:g.length,rate:true,value:g.filter(r => r[field]).length/g.length}))
+    .sort((a,b) => b.value-a.value);
+}
+
+function counts(rows,key) {
+  const c = {};
+  rows.forEach(r => c[r[key]] = (c[r[key]] || 0)+1);
+  return Object.entries(c).map(([name,n]) => ({name,n,value:n}));
+}
+
+function render() {
+  const cat = $("category").value, wh = $("warehouse").value;
+  const rows = DATA.orders.filter(r => (!cat || r.category === cat) && (!wh || r.warehouse === wh));
+  const d = rows.filter(done);
+  const share = f => d.length ? pct(d.filter(f).length/d.length) : "–";
+  $("tiles").innerHTML = [
+    ["Orders",rows.length,"All orders in scope"],
+    ["Completed orders",d.length,"Delivered or returned"],
+    ["Return rate",share(r=>r.returned),"Returned / completed"],
+    ["Late rate",share(r=>r.late),"Late / completed"]
+  ].map(([label,v,note]) => `<article class="tile"><div class="tile-label"><span>${label}</span><span>●</span></div><strong class="tile-value">${typeof v === "number" ? v.toLocaleString() : v}</strong><small class="tile-note">${note}</small></article>`).join("");
+  bars("byCategory",rates(d,"category","returned"),pct);
+  bars("byWarehouse",rates(d,"warehouse","late"),pct);
+  bars("byLate",rates(d.map(r=>({...r,timing:r.late?"Late":"On time"})),"timing","returned"),pct);
+  bars("reasons",counts(d.filter(r=>r.returned),"reason").filter(i=>i.name).sort((a,b)=>b.n-a.n),String);
+  bars("byMethod",rates(d,"method","late"),pct);
+  const names=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  bars("months",names.map((name,i)=>{const n=rows.filter(r=>r.month===i+1).length;return{name,n,value:n};}),String);
+  const stock=DATA.stock.filter(p=>!cat||p.category===cat);
+  $("stock").innerHTML="<thead><tr><th>Product</th><th>Category</th><th>Stock</th><th>Reorder point</th><th>Status</th></tr></thead><tbody>"+
+    stock.map(p=>`<tr><td>${escapeHtml(p.name)}</td><td>${escapeHtml(p.category)}</td><td>${p.stock}</td><td>${p.reorder}</td><td><span class="status ${"status-"+p.flag.toLowerCase().replace(/[^a-z]+/g,"-")}">${escapeHtml(p.flag)}</span></td></tr>`).join("")+"</tbody>";
+  $("activeSummary").textContent=`${cat||"All categories"} · ${wh||"All warehouses"} · ${rows.length.toLocaleString()} orders`;
+}
+
+for (const [id,key] of [["category","category"],["warehouse","warehouse"]]) {
+  const values=[...new Set(DATA.orders.map(r=>r[key]))].sort();
+  $(id).innerHTML='<option value="">All</option>'+values.map(v=>`<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`).join("");
+  $(id).onchange=render;
+}
+$("reset").onclick=()=>{$("category").value="";$("warehouse").value="";render();};
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+customer_id,signup_date,customer_segment,country,state,age_group,lifetime_value_tier
+10001,2024-04-15,Consumer,Canada,Quebec,65+,Silver
+10002,2022-06-09,Small Business,Australia,New South Wales,25-34,Bronze
+10003,2022-11-04,Consumer,United States,California,65+,Bronze
+10004,2022-12-02,Small Business,United States,Washington,18-24,Gold
+10005,2023-07-13,Small Business,United Kingdom,Wales,18-24,Bronze
+10006,2024-11-30,Consumer,United States,Illinois,45-54,Bronze
+10007,2024-01-07,Small Business,South Africa,Western Cape,25-34,Bronze
+10008,2022-02-20,Consumer,United Kingdom,Wales,35-44,Gold
+10009,2023-06-16,Corporate,United States,Florida,25-34,Platinum
+10010,2023-11-25,Corporate,South Africa,Free State,35-44,Bronze
+10011,2022-11-05,Corporate,United States,Washington,18-24,Bronze
+10012,2022-07-13,Small Business,United States,Florida,25-34,Gold
+10013,2025-01-11,VIP,United States,Florida,45-54,Gold
+10014,2022-03-04,Consumer,United Kingdom,Scotland,25-34,Bronze
+10015,2024-12-11,Consumer,USA,Texas,35-44,Gold
+10016,2023-04-14,VIP,USA,Washington,35-44,Bronze
+10017,2024-02-16,Consumer,United States,Florida,55-64,Silver
+10018,2022-12-03,Consumer,UK,Scotland,25-34,Silver
+10019,2023-11-07,Consumer,United States,New York,25-34,Silver
+10020,2024-06-22,Small Business,United Kingdom,Scotland,35-44,Silver
+10021,2023-03-29,Small Business,Australia,Queensland,45-54,Bronze
+10022,2024-07-21,Consumer,United States,New York,65+,Bronze
+10023,2023-11-06,Consumer,United Kingdom,Wales,18-24,Bronze
+10024,2025-10-10,Consumer,United States,California,35-44,Bronze
+10025,2024-12-01,Consumer,United States,Illinois,45-54,Bronze
+10026,2022-03-04,Consumer,United States,Texas,18-24,Bronze
+10027,2023-03-07,Consumer,United States,California,35-44,Silver
+10028,2023-06-09,Small Business,United States,New York,25-34,Bronze
+10029,2026-05-03,Small Business,United States,New York,25-34,Bronze
+10030,2026-05-13,Consumer,United States,Washington,25-34,Platinum
+10031,2024-11-13,Consumer,United States,Washington,25-34,Gold
+10032,2022-06-08,Consumer,united states,California,35-44,Silver
+10033,2026-03-25,Corporate,United Kingdom,Scotland,25-34,Gold
+10034,2023-10-02,Consumer,South Africa,Gauteng,35-44,Silver
+10035,2024-08-07,Consumer,United Kingdom,Wales,25-34,Bronze
+10036,2024-04-19,Consumer,South Africa,KwaZulu-Natal,25-34,Bronze
+10037,2026-01-16,Consumer,United States,New York,25-34,Silver
+10038,2024-05-23,Consumer,Canada,British Columbia,55-64,Silver
+10039,2025-01-15,Small Business,United Kingdom,England,35-44,Silver
+10040,2026-05-09,VIP,Australia,New South Wales,35-44,Silver
+10041,2023-08-15,Consumer,United States,Washington,35-44,Silver
+10042,2024-01-16,Consumer,United States,California,35-44,Silver
+10043,2022-07-16,Consumer,South Africa,Gauteng,55-64,Platinum
+10044,2023-10-03,Consumer,United States,Florida,35-44,Bronze
+10045,2024-02-28,VIP,Canada,British Columbia,25-34,Silver
+10046,2024-08-31,Consumer,United Kingdom,England,25-34,Silver
+10047,2024-03-08,Small Business,United States,Washington,,Silver
+10048,2025-02-16,Corporate,Australia,Queensland,25-34,Bronze
+10049,2024-07-31,Corporate,United States,Florida,35-44,Silver
+10050,2023-01-27,Small Business,Canada,Alberta,18-24,Gold
+10051,2023-08-12,Small Business,Australia,Victoria,25-34,Bronze
+10052,2025-03-07,Consumer,Canada,Alberta,45-54,Bronze
+10053,2023-10-12,Consumer,South Africa,Western Cape,35-44,Bronze
+10054,2022-01-11,Consumer,United States,Florida,25-34,Bronze
+10055,2025-06-25,Consumer,United States,Texas,25-34,Bronze
+10056,2025-02-27,Small Business,Australia,New South Wales,55-64,Bronze
+10057,2025-03-02,Consumer,United States,California,25-34,Silver
+10058,2023-04-29,VIP,United States,Texas,35-44,Bronze
+10059,2023-11-06,Consumer,United States,Texas,55-64,Bronze
+10060,2024-03-01,VIP,Australia,,,Silver
+10061,2024-09-11,Consumer,U.S.,New York,45-54,Bronze
+10062,2022-04-11,Consumer,United Kingdom,England,25-34,Gold
+10063,2022-09-19,Small Business,South Africa,KwaZulu-Natal,25-34,Bronze
+10064,2022-11-02,Small Business,United States,California,55-64,Silver
+10065,2022-08-02,Consumer,United States,New York,45-54,Bronze
+10066,2022-10-01,Consumer,United States,Texas,,Gold
+10067,2022-09-11,Consumer,South Africa,KwaZulu-Natal,25-34,Bronze
+10068,2024-11-22,Corporate,United States,Washington,45-54,Bronze
+10069,2022-10-19,Consumer,United Kingdom,Scotland,25-34,Gold
+10070,2023-01-07,Consumer,United States,California,65+,Bronze
+10071,2025-09-29,Consumer,United States,Washington,18-24,Bronze
+10072,2022-02-01,Consumer,Australia,New South Wales,25-34,Bronze
+10073,2026-03-19,Small Business,united kingdom,Wales,45-54,Silver
+10074,2024-05-16,Consumer,United States,California,18-24,Silver
+10075,2022-02-28,Small Business,United States,Illinois,45-54,Bronze
+10076,2022-08-06,Consumer,United States,Washington,18-24,Silver
+10077,2025-04-18,Consumer,Australia,Queensland,25-34,Gold
+10078,2022-05-14,Corporate,Canada,British Columbia,45-54,Bronze
+10079,2022-11-26,Consumer,U.S.,California,65+,Bronze
+10080,2024-12-25,Small Business,United States,Illinois,18-24,Platinum
+10081,2022-10-27,VIP,United States,Washington,35-44,Silver
+10082,2022-06-27,Consumer,Canada,,45-54,Bronze
+10083,2024-07-12,Consumer,United States,Florida,55-64,Silver
+10084,2022-07-15,Consumer,United States,Florida,35-44,Bronze
+10085,2024-05-04,Consumer,United States,California,35-44,Platinum
+10086,2025-05-15,Small Business,United States,Washington,25-34,Platinum
+10087,2026-04-07,Consumer,Canada,Quebec,25-34,Bronze
+10088,2026-05-01,Consumer,Canada,British Columbia,65+,Bronze
+10089,2023-12-26,Consumer,United Kingdom,England,65+,Bronze
+10090,2022-11-28,Consumer,United States,,55-64,Silver
+10091,2023-02-18,VIP,United Kingdom,Wales,25-34,Bronze
+10092,2024-06-01,Consumer,United Kingdom,Wales,25-34,Silver
+10093,2022-12-12,Small Business,Australia,Queensland,45-54,Silver
+10094,2024-10-07,Consumer,South Africa,KwaZulu-Natal,25-34,Gold
+10095,2023-04-17,Consumer,Canada,Quebec,25-34,Bronze
+10096,2023-08-29,Corporate,United States,Florida,18-24,Bronze
+10097,2022-06-23,Small Business,United States,Texas,,Silver
+10098,2022-05-23,VIP,United States,Texas,25-34,Silver
+10099,2022-07-18,VIP,United States,Texas,18-24,Silver
+10100,2024-10-10,Consumer,United States,New York,35-44,Gold
+10101,2024-07-03,Consumer,United States,California,35-44,Silver
+10102,2023-03-14,Consumer,United Kingdom,England,65+,Gold
+10103,2025-12-16,VIP,United Kingdom,Wales,25-34,Bronze
+10104,2025-07-13,Consumer,United States,Illinois,45-54,Bronze
+10105,2022-12-31,Consumer,South Africa,Western Cape,45-54,Platinum
+10106,2022-11-29,Corporate,South Africa,Western Cape,55-64,Silver
+10107,2025-05-04,Consumer,United States,Florida,18-24,Bronze
+10108,2022-03-31,Consumer,United States,New York,35-44,Gold
+10109,2025-02-09,Corporate,South Africa,Western Cape,35-44,Bronze
+10110,2025-07-13,Small Business,South Africa,Western Cape,25-34,Bronze
+10111,2022-07-28,Consumer,Canada,British Columbia,25-34,Silver
+10112,2023-10-09,Consumer,United States,Texas,18-24,Gold
+10113,2022-06-17,Consumer,United States,Texas,65+,Silver
+10114,2024-10-17,Consumer,United States,Florida,55-64,Gold
+10115,2026-04-08,Consumer,Australia,Victoria,25-34,Bronze
+10116,2023-11-09,Consumer,Canada,Quebec,45-54,Bronze
+10117,2026-05-13,Consumer,United States,Florida,25-34,Silver
+10118,2022-09-25,Consumer,United States,Illinois,25-34,Bronze
+10119,2022-05-17,Consumer,United States,Florida,35-44,Bronze
+10120,2024-11-01,Corporate,United States,Illinois,25-34,Bronze
+10121,2023-10-30,Consumer,South Africa,Free State,18-24,Bronze
+10122,2024-08-24,Consumer,United States,Texas,25-34,Gold
+10123,2025-01-02,Consumer,United States,New York,25-34,Bronze
+10124,2022-07-06,Consumer,South Africa,Western Cape,,Bronze
+10125,2025-11-02,Corporate,United States,California,18-24,Silver
+10126,2025-08-03,Consumer,United States,,55-64,Bronze
+10127,2022-04-17,VIP,Canada,Alberta,18-24,Silver
+10128,2022-03-06,Consumer,United States,Texas,45-54,Silver
+10129,2024-04-07,Consumer,United States,Washington,65+,Silver
+10130,2024-04-11,Consumer,United States,New York,,Silver
+10131,2024-10-11,Consumer,United States,California,25-34,Bronze
+10132,2023-03-31,Corporate,United States,New York,,Silver
+10133,2024-03-09,Consumer,United States,Texas,35-44,Bronze
+10134,2022-12-28,Consumer,Canada,British Columbia,25-34,Silver
+10135,2022-11-12,Consumer,United States,California,25-34,Bronze
+10136,2024-02-23,Small Business,United Kingdom,Wales,55-64,Bronze
+10137,2025-12-07,VIP,United Kingdom,Wales,55-64,Bronze
+10138,2025-11-05,Small Business,United Kingdom,England,35-44,Bronze
+10139,2022-12-13,Consumer,United States,Illinois,35-44,Bronze
+10140,2023-08-10,Corporate,United States,Illinois,25-34,Platinum
+10141,2025-04-12,Small Business,United Kingdom,England,35-44,Bronze
+10142,2023-05-28,Corporate,Australia,Queensland,35-44,Bronze
+10143,2022-07-13,Consumer,South Africa,Western Cape,35-44,Bronze
+10144,2024-04-17,Consumer,United Kingdom,Wales,25-34,Gold
+10145,2026-04-13,Small Business,United States,Illinois,25-34,Bronze
+10146,2026-04-09,Consumer,United States,Florida,45-54,Bronze
+10147,2023-04-24,Consumer,United States,Illinois,18-24,Bronze
+10148,2023-10-02,Consumer,United States,New York,25-34,Bronze
+10149,2025-09-04,Consumer,United States,Washington,45-54,Bronze
+10150,2022-09-11,Corporate,australia,New South Wales,35-44,Bronze
+10151,2025-07-17,Consumer,U.S.,New York,65+,Silver
+10152,2024-10-23,Consumer,United States,Florida,18-24,Bronze
+10153,2024-07-21,Consumer,Australia,New South Wales,45-54,Bronze
+10154,2022-03-03,Corporate,United States,Washington,25-34,Bronze
+10155,2025-02-12,Consumer,United States,Washington,25-34,Bronze
+10156,2026-06-02,Corporate,USA,California,45-54,Bronze
+10157,2024-01-02,VIP,Australia,Victoria,45-54,Silver
+10158,2022-05-12,Corporate,United Kingdom,England,45-54,Silver
+10159,2024-09-30,Consumer,United Kingdom,England,25-34,Bronze
+10160,2025-10-07,Consumer,United States,Illinois,55-64,Bronze
+10161,2024-11-22,Consumer,United Kingdom,England,25-34,Gold
+10162,2024-10-04,VIP,United Kingdom,England,18-24,Bronze
+10163,2025-01-29,Consumer,United States,Texas,55-64,Silver
+10164,2025-11-11,Small Business,United Kingdom,Wales,55-64,Bronze
+10165,2023-10-01,Consumer,Australia,Victoria,25-34,Bronze
+10166,2022-08-22,Small Business,Australia,New South Wales,25-34,Gold
+10167,2023-07-13,Consumer,U.S.,California,25-34,Bronze
+10168,2026-01-04,Consumer,Canada,Alberta,18-24,Bronze
+10169,2023-07-03,Consumer,United Kingdom,Scotland,65+,Bronze
+10170,2023-06-14,Consumer,United Kingdom,Scotland,35-44,Silver
+10171,2025-11-18,VIP,United States,California,55-64,Bronze
+10172,2026-02-24,Consumer,United States,Illinois,45-54,Bronze
+10173,2023-04-17,Consumer,united states,Florida,25-34,Bronze
+10174,2024-03-14,Consumer,Canada,British Columbia,25-34,Silver
+10175,2023-01-17,Consumer,South Africa,KwaZulu-Natal,,Silver
+10176,2025-01-18,Consumer,Canada,Ontario,55-64,Bronze
+10177,2024-12-30,Consumer,United States,Washington,25-34,Bronze
+10178,2022-12-05,Small Business,United States,,45-54,Bronze
+10179,2024-02-16,Consumer,United States,New York,25-34,Bronze
+10180,2023-01-31,Small Business,United States,California,18-24,Silver
+10181,2022-09-06,Small Business,United Kingdom,Wales,35-44,Bronze
+10182,2022-10-13,Consumer,South Africa,Gauteng,35-44,Gold
+10183,2024-01-13,Consumer,United States,Texas,25-34,Bronze
+10184,2022-01-15,Consumer,United States,New York,25-34,Silver
+10185,2022-03-02,Consumer,South Africa,Free State,55-64,Silver
+10186,2023-05-03,Corporate,Australia,Victoria,45-54,Gold
+10187,2024-12-19,Consumer,United States,,25-34,Gold
+10188,2023-05-26,Small Business,United Kingdom,Wales,25-34,Silver
+10189,2022-04-23,VIP,South Africa,KwaZulu-Natal,55-64,Silver
+10190,2024-06-20,Consumer,United States,Illinois,55-64,Bronze
+10191,2023-09-19,Consumer,United States,Texas,25-34,Bronze
+10192,2022-06-25,Consumer,United States,California,35-44,Gold
+10193,2025-03-16,Consumer,United States,Illinois,55-64,Bronze
+10194,2022-11-06,Consumer,United States,Illinois,25-34,Bronze
+10195,2023-08-04,Consumer,Australia,New South Wales,25-34,Bronze
+10196,2023-09-21,Small Business,South Africa,Free State,25-34,Platinum
+10197,2023-08-14,Consumer,United States,Florida,25-34,Gold
+10198,2026-03-01,Consumer,United Kingdom,Scotland,,Gold
+10199,2025-10-05,Consumer,United States,New York,55-64,Silver
+10200,2024-02-02,Consumer,Canada,British Columbia,25-34,Silver
+10201,2022-03-15,Small Business,Australia,New South Wales,18-24,Silver
+10202,2025-03-01,Consumer,United States,Texas,45-54,Silver
+10203,2022-10-26,Consumer,Australia,Victoria,25-34,Gold
+10204,2022-10-11,Consumer,United States,Washington,45-54,Bronze
+10205,2024-12-22,Consumer,United States,,45-54,Bronze
+10206,2023-02-10,Small Business,United States,Washington,25-34,Silver
+10207,2024-06-05,Consumer,United States,,,Silver
+10208,2022-05-06,Small Business,United States,Illinois,35-44,Gold
+10209,2022-07-13,Small Business,South Africa,KwaZulu-Natal,45-54,Gold
+10210,2025-01-10,Consumer,United States,Illinois,,Gold
+10211,2023-06-06,Corporate,United States,Illinois,45-54,Silver
+10212,2022-09-12,Consumer,Canada,Quebec,,Bronze
+10213,2024-04-01,VIP,Canada,Quebec,,Silver
+10214,2022-12-30,Consumer,U.S.,Florida,55-64,Gold
+10215,2023-03-02,Consumer,United States,,55-64,Bronze
+10216,2024-10-09,Consumer,United States,Texas,35-44,Bronze
+10217,2025-08-01,Small Business,South Africa,Gauteng,35-44,Silver
+10218,2023-05-06,Corporate,United Kingdom,England,18-24,Gold
+10219,2026-05-22,Small Business,U.S.,Florida,55-64,Silver
+10220,2022-09-24,Consumer,Canada,British Columbia,,Silver
+10221,2025-07-03,VIP,United States,California,45-54,Gold
+10222,2023-01-19,Consumer,Canada,British Columbia,35-44,Gold
+10223,2022-11-17,Small Business,canada ,Ontario,25-34,Bronze
+10224,2022-05-13,Corporate,United Kingdom,England,55-64,Silver
+10225,2025-02-10,Consumer,United States,Texas,18-24,Silver
+10226,2024-11-19,Small Business,Australia,New South Wales,35-44,Bronze
+10227,2022-02-08,Consumer,South Africa,KwaZulu-Natal,35-44,Bronze
+10228,2023-03-05,Consumer,Canada,Quebec,25-34,Bronze
+10229,2025-04-06,Consumer,South Africa,Free State,25-34,Silver
+10230,2024-05-19,Consumer,Canada,Alberta,25-34,Silver
+10231,2024-03-01,Corporate,United States,California,35-44,Bronze
+10232,2022-11-01,Consumer,United States,New York,35-44,Bronze
+10233,2023-09-23,Consumer,United States,Florida,18-24,Bronze
+10234,2023-12-07,Consumer,united states,Washington,35-44,Bronze
+10235,2026-03-23,Consumer,Canada,Alberta,45-54,Bronze
+10236,2023-07-13,Corporate,United States,New York,35-44,Silver
+10237,2023-10-26,Consumer,United Kingdom,Scotland,35-44,Gold
+10238,2023-06-16,Consumer,United Kingdom,Wales,65+,Silver
+10239,2025-02-17,Consumer,United States,Florida,25-34,Bronze
+10240,2022-01-01,Consumer,South Africa,Gauteng,25-34,Silver
+10241,2025-06-30,Consumer,Australia,Victoria,35-44,Silver
+10242,2026-01-30,Corporate,United States,Washington,45-54,Bronze
+10243,2023-06-01,Consumer,South Africa,KwaZulu-Natal,25-34,Silver
+10244,2022-10-24,VIP,United States,California,35-44,Platinum
+10245,2024-10-19,VIP,Canada,Quebec,35-44,Silver
+10246,2022-07-30,Consumer,South Africa,Gauteng,65+,Silver
+10247,2024-10-15,Consumer,Australia,New South Wales,,Bronze
+10248,2022-11-28,Consumer,United Kingdom,Scotland,45-54,Bronze
+10249,2023-02-26,Consumer,United States,New York,55-64,Platinum
+10250,2025-01-02,Consumer,United States,Illinois,18-24,Bronze
+10251,2022-04-26,Consumer,United States,Texas,18-24,Silver
+10252,2025-10-16,Small Business,United States,California,35-44,Bronze
+10253,2022-06-10,Consumer,United States,New York,55-64,Bronze
+10254,2025-10-23,Consumer,United States,Washington,25-34,Bronze
+10255,2024-04-14,Consumer,United States,Florida,65+,Gold
+10256,2023-08-02,Consumer,United Kingdom,England,25-34,Bronze
+10257,2022-04-19,Consumer,United States,New York,25-34,Bronze
+10258,2022-09-13,Small Business,canada ,British Columbia,45-54,Bronze
+10259,2024-06-12,Consumer,United States,New York,18-24,Bronze
+10260,2023-08-18,Consumer,United States,New York,45-54,Silver
+10261,2023-03-27,Consumer,Australia,New South Wales,55-64,Gold
+10262,2023-06-11,VIP,Australia,New South Wales,55-64,Silver
+10263,2025-09-27,Small Business,Australia,New South Wales,35-44,Silver
+10264,2023-09-27,Consumer,United States,Florida,18-24,Gold
+10265,2024-02-04,Consumer,Canada,British Columbia,25-34,Gold
+10266,2023-06-11,Consumer,Australia,Queensland,25-34,Silver
+10267,2022-06-30,Small Business,United States,California,55-64,Bronze
+10268,2022-08-11,Consumer,United States,Florida,55-64,Silver
+10269,2023-10-02,VIP,United States,Florida,18-24,Silver
+10270,2022-06-05,Consumer,Canada,Quebec,45-54,Bronze
+10271,2023-05-06,Small Business,United States,Illinois,45-54,Platinum
+10272,2023-06-22,Consumer,United States,Texas,55-64,Bronze
+10273,2025-04-12,Small Business,United Kingdom,England,18-24,Platinum
+10274,2023-04-15,Consumer,United States,California,35-44,Bronze
+10275,2023-03-16,Consumer,United States,California,35-44,Bronze
+10276,2024-11-09,Consumer,United States,Texas,45-54,Gold
+10277,2023-02-12,Consumer,United States,California,35-44,Bronze
+10278,2022-01-23,Consumer,United States,California,55-64,Bronze
+10279,2024-03-19,Small Business,United States,,45-54,Bronze
+10280,2022-10-22,VIP,Canada,British Columbia,35-44,Silver
+10281,2026-02-20,VIP,United Kingdom,Scotland,18-24,Silver
+10282,2022-04-17,Consumer,United States,Washington,65+,Bronze
+10283,2025-01-18,VIP,United States,Washington,35-44,Bronze
+10284,2022-10-02,VIP,United States,Illinois,65+,Bronze
+10285,2023-06-03,Corporate,United States,,25-34,Platinum
+10286,2023-04-09,Consumer,South Africa,Free State,25-34,Bronze
+10287,2025-06-30,Consumer,United States,New York,35-44,Platinum
+10288,2023-06-08,Consumer,United States,Illinois,25-34,Bronze
+10289,2023-04-21,Corporate,Canada,Quebec,35-44,Bronze
+10290,2022-02-13,Consumer,United States,Washington,35-44,Silver
+10291,2024-09-10,Consumer,United States,Texas,45-54,Gold
+10292,2022-08-22,Small Business,Australia,Victoria,65+,Gold
+10293,2023-06-29,Consumer,United States,California,25-34,Silver
+10294,2022-12-26,Consumer,United Kingdom,England,18-24,Bronze
+10295,2024-02-24,Consumer,United States,Texas,25-34,Bronze
+10296,2024-07-31,Consumer,United States,New York,25-34,Bronze
+10297,2024-11-16,Small Business,United States,Florida,,Bronze
+10298,2024-10-20,Consumer,United Kingdom,England,45-54,Bronze
+10299,2024-03-10,Consumer,South Africa,Gauteng,45-54,Bronze
+10300,2024-03-03,Consumer,U.S.,Washington,45-54,Gold
