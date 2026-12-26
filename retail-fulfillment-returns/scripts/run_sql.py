@@ -1,4 +1,3 @@
-"""Load the clean CSVs into an in-memory SQLite database and run every query."""
 import sqlite3
 from pathlib import Path
 

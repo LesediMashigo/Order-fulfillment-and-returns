@@ -1,4 +1,3 @@
-"""Clean the raw CSVs. Reads data/raw and writes data/clean: python scripts/clean.py"""
 from pathlib import Path
 
 import pandas as pd

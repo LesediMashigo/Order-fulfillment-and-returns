@@ -1,4 +1,3 @@
-"""Embed the clean data in the dashboard template: writes dashboard/index.html."""
 import json
 from pathlib import Path
 

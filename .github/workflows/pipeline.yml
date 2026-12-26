@@ -1,4 +1,5 @@
 name: Validate analytics pipeline
+run-name: "Data portfolio pipeline validation"
 
 on:
   push:

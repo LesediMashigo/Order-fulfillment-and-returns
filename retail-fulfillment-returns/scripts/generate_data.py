@@ -1,4 +1,3 @@
-"""Generate the synthetic raw CSVs (fixed seed)."""
 from pathlib import Path
 import numpy as np, pandas as pd
 from datetime import date, timedelta as td

@@ -1,4 +1,3 @@
-"""Summarise delivery, return and inventory results."""
 import json
 from pathlib import Path
 
