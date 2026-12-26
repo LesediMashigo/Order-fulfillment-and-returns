@@ -1,4 +1,5 @@
 -- Late delivery rate by warehouse and shipping method (completed orders)
+-- Completed orders are Delivered or Returned; lateness is delivery_days > promised_days.
 SELECT warehouse_region,
        shipping_method,
        COUNT(*) AS completed_orders,

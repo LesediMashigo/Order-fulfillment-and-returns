@@ -1,0 +1,11 @@
+{
+  "orders": 488,
+  "completed_orders": 461,
+  "return_rate": 0.187,
+  "late_rate": 0.206,
+  "inventory": {
+    "out_of_stock": 6,
+    "below_reorder_point": 16,
+    "over_1000": 5
+  }
+}

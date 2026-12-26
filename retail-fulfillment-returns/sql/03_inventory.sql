@@ -1,4 +1,5 @@
--- Products that need restocking or look overstocked
+-- Inventory exception report: identify stockout, reorder, and overstock items.
+-- "Overstock" is used for in-stock items above 1,000 units, even if no reorder breach exists.
 SELECT product_id,
        product_name,
        category,

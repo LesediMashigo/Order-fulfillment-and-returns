@@ -4,6 +4,10 @@
 
 [Live dashboard](https://lesedimashigo.github.io/Order-fulfillment-and-returns/retail-fulfillment-returns/dashboard/index.html) · [Data dictionary](docs/data_dictionary.md) · [Power BI guide](powerbi/dashboard_guide.md)
 
+## 30-second overview
+
+This end-to-end synthetic retail project cleans 500 source orders, validates relationships and metrics with Python and SQLite SQL, summarizes fulfillment and return performance, and publishes an interactive dashboard. Recruiters can open the live dashboard, review the methodology, or reproduce the full pipeline locally.
+
 > **Project status:** complete and reproducible  
 > **Data:** synthetic; intentionally includes data-quality issues and designed patterns  
 > **Coverage:** November 2024–October 2026
@@ -109,34 +113,55 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000/dashboard/index.html`.
 
-## Publish with GitHub Pages
-
-For a recruiter-accessible demo:
-
-1. Create a GitHub repository and push this `data-portfolio/` directory.
-2. In the repository, open **Settings → Pages**.
-3. Set the source to the default branch and `/ (root)`.
-4. Open `https://<username>.github.io/<repository>/retail-fulfillment-returns/dashboard/index.html`.
-5. Update the portfolio README links with the final dashboard and project URLs.
-
-The repository has been initialized locally, but it has not been connected to GitHub or committed because no repository/credentials were provided.
-
 ## Run the project
+
+### Windows PowerShell
 
 From `data-portfolio/`:
 
 ```bash
+py -m venv .venv
+. .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 cd retail-fulfillment-returns
+python scripts\generate_data.py
+python scripts\clean.py
+python scripts\analysis.py
+python scripts\run_sql.py
+python scripts\build_dashboard.py
+python -m http.server 8000
+```
 
+Then open `http://localhost:8000/dashboard/index.html`.
+
+### macOS/Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+cd retail-fulfillment-returns
 python scripts/generate_data.py
 python scripts/clean.py
 python scripts/analysis.py
 python scripts/run_sql.py
 python scripts/build_dashboard.py
+python -m http.server 8000
 ```
 
-For a dashboard-specific rebuild, run `python scripts/build_dashboard.py` from `retail-fulfillment-returns/`.
+The pipeline writes clean CSVs, `analysis_summary.json`, SQL query output, and `dashboard/index.html`.
+
+## Data flow
+
+```text
+raw CSV files
+  → scripts/generate_data.py
+  → scripts/clean.py
+  → data/clean/*.csv
+  ├→ scripts/analysis.py → analysis_summary.json
+  ├→ scripts/run_sql.py → SQLite SQL outputs
+  └→ scripts/build_dashboard.py → dashboard/index.html
+```
 
 ## Repository structure
 
@@ -148,6 +173,7 @@ dashboard/     interactive HTML dashboard
 images/        full dashboard screenshot and dashboard-card exports
 powerbi/       Power BI/dashboard design guide
 docs/          data dictionary
+tests/         automated pipeline and output checks
 ```
 
 ## Limitations and integrity notes
@@ -161,8 +187,6 @@ docs/          data dictionary
 
 ## Next improvements
 
-- Publish a stable public demo.
-- Add automated data-quality and dashboard-output tests.
-- Separate a reusable data model from presentation code.
+- Build the planned Power BI dashboard.
 - Compare warehouse and category results across time.
 - Expand inventory analysis to demand, lead time, and safety stock.

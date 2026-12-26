@@ -1,4 +1,5 @@
 """Summarise delivery, return and inventory results."""
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -28,3 +29,18 @@ print("Supplier 507:\n", done.groupby(done["supplier_id"] == 507)["is_returned"]
 print("Out of stock:", (products["stock_quantity"] == 0).sum())
 print("Below reorder point:", (products["stock_quantity"] < products["reorder_point"]).sum())
 print("Stock over 1000:", (products["stock_quantity"] > 1000).sum())
+
+summary = {
+    "orders": int(len(orders)),
+    "completed_orders": int(len(done)),
+    "return_rate": round(float(done["is_returned"].mean()), 3),
+    "late_rate": round(float(done["is_late"].mean()), 3),
+    "inventory": {
+        "out_of_stock": int((products["stock_quantity"] == 0).sum()),
+        "below_reorder_point": int((products["stock_quantity"] < products["reorder_point"]).sum()),
+        "over_1000": int((products["stock_quantity"] > 1000).sum()),
+    },
+}
+(ROOT / "analysis_summary.json").write_text(
+    json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+print("\nWrote analysis_summary.json")
