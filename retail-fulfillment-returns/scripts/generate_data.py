@@ -8,7 +8,6 @@ rng=np.random.default_rng(42)
 ch=lambda a,p=None: a[rng.choice(len(a),p=None if p is None else np.array(p)/sum(p))]
 START,END,SNAP=date(2024,11,1),date(2026,10,31),date(2026,11,1)
 
-# products
 cats={'Electronics':(28,{'Headphones':(30,250),'Smartwatches':(60,400),'Phone Accessories':(8,60),'Speakers':(25,220)}),
  'Apparel':(26,{"Men's Clothing":(15,90),"Women's Clothing":(18,120),'Footwear':(35,160),'Outerwear':(50,240)}),
  'Home & Kitchen':(18,{'Cookware':(20,180),'Small Appliances':(30,220),'Home Decor':(10,90)}),
@@ -39,7 +38,7 @@ P.loc[P.product_id.isin(bad_ids),'supplier_id']=BAD
 sold.loc[sold.product_id.isin(bad_ids),'supplier_id']=BAD
 pop=rng.lognormal(0,.8,len(sold))*sold.category.map({'Electronics':1.5,'Apparel':1.4,'Home & Kitchen':.9,'Beauty':.9,'Sports & Outdoors':.7,'Toys & Games':.7}).values
 
-# customers
+
 ctry={'United States':(48,['California','Texas','New York','Florida','Illinois','Washington']),'United Kingdom':(15,['England','Scotland','Wales']),'Canada':(13,['Ontario','Quebec','British Columbia','Alberta']),'South Africa':(14,['Gauteng','Western Cape','KwaZulu-Natal','Free State']),'Australia':(10,['New South Wales','Victoria','Queensland'])}
 C=[]
 for i in range(300):
@@ -52,14 +51,12 @@ orphan_c=sorted(int(x) for x in rng.choice(C.customer_id,3,replace=False))
 buyers=C[~C.customer_id.isin(orphan_c)].reset_index(drop=True)
 act=rng.lognormal(0,.8,len(buyers))*buyers.customer_segment.map({'Consumer':1,'Small Business':1.5,'Corporate':1.4,'VIP':2.5}).values
 
-# order dates with seasonality and growth
 days=[START+td(i) for i in range((END-START).days+1)]
 mw={1:.8,2:.75,3:.9,4:.9,5:1,6:.95,7:1.05,8:1,9:1,10:1.15,11:2.0,12:2.2}
 w=np.array([mw[d.month]*(1+.25*(d-START).days/730)*(1.15 if d.weekday()>=5 else 1)*(2.2 if d.month==11 and 24<=d.day<=30 else 1) for d in days])
 N=488
 odates=sorted(days[j] for j in rng.choice(len(days),N,p=w/w.sum()))
 
-# assignment: every non-orphan customer and product is used at least once, never before signup/launch
 def assign(table,datecol,weights):
     out=[None]*N
     free=[int(x) for x in rng.permutation(N)]
@@ -137,7 +134,6 @@ special=rng.choice(100,11,replace=False)
 P.loc[special[:6],'stock_quantity']=0
 P.loc[special[6:],'stock_quantity']=[1850,2400,3100,2750,1990]
 
-# quality issues
 def pick(mask,df,k): return rng.choice(df.index[mask],k,replace=False)
 O['order_date']=O.order_date.map(str).astype(object)
 fm=pick(O.index>=0,O,55)

@@ -29,7 +29,6 @@ def parse_date(s):
     return pd.to_datetime(s, format="%b %d, %Y")
 
 
-# Orders
 orders = orders.drop_duplicates().reset_index(drop=True)
 orders["order_date"] = orders["order_date"].map(parse_date)
 for col in ["ship_date", "delivery_date", "return_date"]:
@@ -52,7 +51,6 @@ orders["flag_extreme_delay"] = (orders["delivery_days"] >= 25).fillna(False)
 orders["flag_discount_over_40"] = orders["discount_applied"] > 0.40
 orders["flag_shipping_outlier"] = orders["shipping_cost"] >= 90
 
-# Products
 products["category"] = canonical(
     products["category"],
     ["Electronics", "Apparel", "Home & Kitchen", "Beauty",
@@ -60,7 +58,6 @@ products["category"] = canonical(
 products["supplier_id"] = products["supplier_id"].astype("Int64")
 products["stock_quantity"] = products["stock_quantity"].astype("Int64")
 
-# Customers
 country_map = {
     "united states": "United States", "usa": "United States", "u.s.": "United States",
     "united kingdom": "United Kingdom", "uk": "United Kingdom",
@@ -69,7 +66,6 @@ country_map = {
 customers["country"] = tidy(customers["country"]).str.lower().map(country_map)
 customers[["state", "age_group"]] = customers[["state", "age_group"]].fillna("Unknown")
 
-# Checks
 assert orders["order_id"].is_unique
 assert orders["product_id"].isin(products["product_id"]).all()
 assert orders["customer_id"].isin(customers["customer_id"]).all()

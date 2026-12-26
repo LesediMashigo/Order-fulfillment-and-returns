@@ -10,7 +10,6 @@ CLEAN = ROOT / "data" / "clean"
 orders = pd.read_csv(CLEAN / "orders_clean.csv", parse_dates=["order_date"])
 products = pd.read_csv(CLEAN / "products_clean.csv")
 
-# Rates use completed orders: delivered or returned
 done = orders[orders["order_status"].isin(["Delivered", "Returned"])].merge(
     products[["product_id", "category", "supplier_id"]], on="product_id")
 done["is_late"] = done["is_late"].astype(bool)
